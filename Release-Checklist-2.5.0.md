@@ -119,15 +119,15 @@ release candidates).
     2.  [ ] ~~OhLoh~~ [OpenHub](https://www.openhub.net/p/mixxx)
     3.  [ ] [Macupdate.com](https://www.macupdate.com/app/mac/33059/mixxx)
 8.  [ ] Social Media / Forums
-    3.  [ ] LinkedIn Connected DJs group
-    4.  [ ] Reddit r/DJs, r/Mixxx, r/linuxaudio, r/linux, r/Beatmatch
-    5.  [ ] DJTechTools Forums
-    6.  [ ] TranceAddict Forums
-    7.  [ ] omgubuntu.co.uk
-    8.  [ ] YouTube channels
+    1.  [ ] LinkedIn Connected DJs group
+    2.  [ ] Reddit r/DJs, r/Mixxx, r/linuxaudio, r/linux, r/Beatmatch
+    3.  [ ] DJTechTools Forums
+    4.  [ ] TranceAddict Forums
+    5.  [ ] omgubuntu.co.uk
+    6.  [ ] YouTube channels
         1. [ ] Crossfader: https://www.youtube.com/channel/UCM4u0gp8gm99w9MXQ7ZI8Mw
         2. [ ] ~~unfa: https://www.youtube.com/user/unfa00~~ ([stepped down iiuc](https://www.youtube.com/watch?v=GHx6qyQZNjc))
-    9.  [ ] librearts.org
+    7.  [ ] librearts.org
 9.  [ ] Update [SourceForge](https://sourceforge.net/projects/mixxx/) to
     point people to the newest version
 
