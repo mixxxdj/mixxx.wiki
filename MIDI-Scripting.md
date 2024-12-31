@@ -1393,6 +1393,9 @@ The `enum` setting contains further definition as part of its body. Value enumer
 * `color`: The colored rectangle to display in the combobox, next to the label. No rectangle shown if unset.
 * `default`: An default value for the setting. If multiple values define this setting, the last one will take precedence. 
 
+> [!CAUTION]
+> Unlike the `label` of the `<option>`, the `<value>`'s `label` doesn't support the `:hwbtn:` marker. This is a [known limitation](https://github.com/mixxxdj/mixxx/issues/14085) which we are plannning to address in the future.
+
 ##### Additional attributes for the `color` type
 
 The `color` setting may the following additional attributes:
