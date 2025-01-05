@@ -43,11 +43,11 @@ release candidates).
     4. [x] Check Debian Changelog and PPA destination 
 9. [x] Build release candidates:
     1.  [x] CMakeLists.txt Update VERSION and MIXXX_VERSION_PRERELEASE
-10. [ ] Perform QA testing with all release candidate binaries (Smoke Test) 
-    1. [ ] macOS Intel
-    2. [ ] macOS ARM
-    3. [ ] Ubuntu
-    4. [ ] Windows
+10. [x] Perform QA testing with all release candidate binaries (Smoke Test) 
+    1. [x] macOS Intel
+    2. [x] macOS ARM
+    3. [x] Ubuntu
+    4. [x] Windows
 11. [X] Add a git tag with a GPG signature 
     1. [X] Update CHANGELOG.md and Replace (unreleased) with the current Date and add a commit "Release 2.4.0"
     2. [X] ```git tag -s 2.5.0 -m "Mixxx 2.5.0"```  (double check identity / email you are using to tag!)
@@ -57,32 +57,32 @@ release candidates).
         release commit.
     4. [X] **Once pushed, a tag is forever. Never delete a tag from a
         remote.**
-12. [ ] Verify release binaries are available
-    1. [ ] https://downloads.mixxx.org/releases/2.5.0/
-    2. [ ] https://launchpad.net/~mixxx/+archive/ubuntu/mixxx  
+12. [x] Verify release binaries are available
+    1. [x] https://downloads.mixxx.org/releases/2.5.0/
+    2. [x] https://launchpad.net/~mixxx/+archive/ubuntu/mixxx  
 13. [ ] Release
     1. [ ] Record SHA256sum of all packages in the [Release Checksums
         Google
         Doc](https://docs.google.com/spreadsheets/d/1E5vFa0gKf47P3LMMXpnr3JzsZ7-ENI03IgOkj9lxYQo/edit#gid=0)
         as a backup and record independent of downloads.mixxx.org (for
         forensic purposes).
-    2. [ ] Make a release in GitHub (do not do this, before the release announcement is ready to publish, because bots and aggregators are scanning the state change and publish trash release announcements within minutes - just to be the first to report about it)
-    3. [ ] Update GitHub issues 
+    2. [x] Make a release in GitHub (do not do this, before the release announcement is ready to publish, because bots and aggregators are scanning the state change and publish trash release announcements within minutes - just to be the first to report about it)
+    3. [x] Update GitHub issues 
         1.  Create a 2.5.1 milestone 
         2.  Target all 2.5.0 issues that have not been fixed to 2.5.1 (or remove the milestone entirely) 
-14. [ ] Manual: Remove the developer version warning https://github.com/mixxxdj/manual/pull/376 and verify it at <https://mixxx.org/manual/2.4/> 
+14. [x] Manual: Remove the developer version warning https://github.com/mixxxdj/manual/pull/376 and verify it at <https://mixxx.org/manual/2.4/> 
 15. [x] Submit the new version to the Microsoft store
     1. [ ] Add the new features to the [description](https://learn.microsoft.com/en-us/windows/apps/publish/publish-your-app/add-and-edit-store-listing-info?pivots=store-installer-msix#description)
     2. [ ] Upload [screenshots](https://learn.microsoft.com/en-us/windows/apps/publish/publish-your-app/add-and-edit-store-listing-info?pivots=store-installer-msix#screenshots)
     3. [x] Write a condensed version of the release notes for the [What's new in this version?](https://learn.microsoft.com/en-us/windows/apps/publish/publish-your-app/add-and-edit-store-listing-info?pivots=store-installer-msix#whats-new-in-this-version) section (1500 characters limit)
     4. [x] Submit the .msi Installer as [app package](https://learn.microsoft.com/en-us/windows/apps/publish/publish-your-app/upload-app-packages?pivots=store-installer-msi-exe) (Note: That the verification process by Microsoft can take up to 3 working days)
-16. [ ] Update the website
-    1. [ ] Update download page:
-        1.  [ ] Do this after posting the announcement forum thread so you
+16. [x] Update the website
+    1. [x] Update download page:
+        1.  [x] Do this after posting the announcement forum thread so you
             can link to the announcement
-        2.  [ ] hide beta downloads
-        3.  [ ] move current release to previous
-        4.  [ ] replace current with new links
+        2.  [x] hide beta downloads
+        3.  [x] move current release to previous
+        4.  [x] replace current with new links
     2. [ ] Update frontpage / features page / etc.
     3. [ ] Update screenshot downloads on Press page.
     4. [ ] Update credits for contributors to latest release.
