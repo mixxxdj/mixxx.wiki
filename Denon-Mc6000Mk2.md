@@ -1,0 +1,1 @@
+Moved to the Mixxx Manual: https://manual.mixxx.org/latest/hardware/controllers/denon_mc6000mk2
