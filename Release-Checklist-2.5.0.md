@@ -60,8 +60,8 @@ release candidates).
 12. [x] Verify release binaries are available
     1. [x] https://downloads.mixxx.org/releases/2.5.0/
     2. [x] https://launchpad.net/~mixxx/+archive/ubuntu/mixxx  
-13. [ ] Release
-    1. [ ] Record SHA256sum of all packages in the [Release Checksums
+13. [x] Release
+    1. [x] Record SHA256sum of all packages in the [Release Checksums
         Google
         Doc](https://docs.google.com/spreadsheets/d/1E5vFa0gKf47P3LMMXpnr3JzsZ7-ENI03IgOkj9lxYQo/edit#gid=0)
         as a backup and record independent of downloads.mixxx.org (for
