@@ -86,7 +86,7 @@ release candidates).
     2. [ ] Update frontpage / features page / etc.
     3. [ ] Update screenshot downloads on Press page.
     4. [ ] Update credits for contributors to latest release.
-    5. [ ] Update <https://mixxx.org/manual/latest> symlink to point to
+    5. [x] Update <https://mixxx.org/manual/latest> symlink to point to
         2.5.
     7. [ ] Update copyright date here and on the blog
 17. [ ] Release announcement:
