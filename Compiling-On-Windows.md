@@ -135,3 +135,20 @@ The build will take some hours.
   Depending on your processor, a full build can take from 5 to 20 minutes.
 
   In order to do a clean build, you can do so with `cmake --build . --clean-first`
+
+### CLion IDE
+
+1. Run the following file: `tools/windows_buildenv.bat`.
+2. Note the suggested CMake flag that is output at the script end.
+    * Should start with `-DCMAKE_TOOLCHAIN_FILE=` and end with `\vcpkg.cmake`
+3. Open the repo directory in CLion.
+4. Select 'Reload CMake project...' in the 'Open Project Wizard' modal.
+5. Select the 'Visual Studio' Toolchain in the Profile configuration.
+    * If this is not available, select 'Manage toolchains...'.
+    * Then add new 'Visual Studio' toolchain (should be Visual Studio 2022).
+6. Add the `CMAKE_TOOLCHAIN_FILE` flag above into the 'CMake Options' input.
+7. Leave everything else as-is, and press 'OK' to close the configuration modal.
+8. The project should attempt to compile when the modal closes. There may be errors but this is OK.
+9. In the top-menu select 'Build' -> 'Build project' or 'Build mixxx' (either is fine). This build should succeed.
+10. There will be a 'Run Configuration' for 'mixxx' now available in the 'Run Configuration' menu in the top-right. This
+    is used to run and debug the application.
