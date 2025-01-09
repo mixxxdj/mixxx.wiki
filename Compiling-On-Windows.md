@@ -142,12 +142,12 @@ The build will take some hours.
 2. Note the suggested CMake flag that is output at the script end.
     * Should start with `-DCMAKE_TOOLCHAIN_FILE=` and end with `\vcpkg.cmake`
 3. Open the repo directory in CLion.
-4. Select 'Reload CMake project...' in the 'Open Project Wizard' modal.
-5. Select the 'Visual Studio' Toolchain in the Profile configuration.
+4. In the 'Open Project Wizard' dialog, select 'Reload CMake project...'.
+5. In the Profile configuration, select the 'Visual Studio' toolchain.
     * If this is not available, select 'Manage toolchains...'.
     * Then add new 'Visual Studio' toolchain (should be Visual Studio 2022).
 6. Add the `CMAKE_TOOLCHAIN_FILE` flag above into the 'CMake Options' input.
-7. Leave everything else as-is, and press 'OK' to close the configuration modal.
+7. Leave everything else as-is, and press 'OK' to close the configuration dialog.
 8. The project should attempt to compile when the modal closes. There may be errors but this is OK.
 9. In the top-menu select 'Build' -> 'Build project' or 'Build mixxx' (either is fine). This build should succeed.
 10. There will be a 'Run Configuration' for 'mixxx' now available in the 'Run Configuration' menu in the top-right. This
