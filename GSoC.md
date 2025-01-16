@@ -23,22 +23,27 @@
 
 For more details read our [Google Summer of Code Advice](gsocadvice) and get in contact with us via a **new** topic in our [Introduce Yourself](https://mixxx.zulipchat.com/#narrow/stream/109123-introduce-yourself) Zulip stream. 
 
-## This Year (2024)
+## This Year (2025)
 
-Mixxx has been accepted for GSoC 2024.  
+Mixxx will apply for GSoC 2025.  
 
 Like last year, ambitious students and developers can contribute to Mixxx or mentor a project, if they are aged 18 or above. The project length is flexible and can be adjusted for small ~90 hours, medium ~175 hours or larger ~350 hours projects. These hours can be timed into a 22 week period. 
 
 We prefer medium sized projects, consisting of smaller tasks that make a difference to our users. This way you will get familiar with Mixxx's code base, C++ and our community at the whole. 
 
-The list of suggested projects can be found here: **[GSoC 2024 Ideas](GSOC-2024-Ideas)** 
+The list of suggested projects can be found here: **[GSoC 2024 Ideas](GSOC-2025-Ideas)** 
 For more inspiration you may crawl our [GitHub Issues](https://github.com/mixxxdj/mixxx/issues)
 
 If you would like to help people learn about GSoC, here you will find [flyers](GSoC-Flyers) you can use to spread the word!  
 
-
 ## Past Years
 
+### 2024
+
+Mixxx has successful mentored two projects 
+
+* [Adding STEM mixing support](https://mixxx.org/news/2024-08-26-stem-mixing) by Antoine Colombier
+* [Harmonic Mixing Enhancements](https://mixxx.org/news/2024-08-24-gsoc-project-report-daniel-fernandes) by Daniel Fernandes
 
 ### 2023
 
