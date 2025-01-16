@@ -31,7 +31,7 @@ Like last year, ambitious students and developers can contribute to Mixxx or men
 
 We prefer medium sized projects, consisting of smaller tasks that make a difference to our users. This way you will get familiar with Mixxx's code base, C++ and our community at the whole. 
 
-The list of suggested projects can be found here: **[GSoC 2024 Ideas](GSOC-2025-Ideas)** 
+The list of suggested projects can be found here: **[GSoC 2025 Ideas](GSOC-2025-Ideas)** 
 For more inspiration you may crawl our [GitHub Issues](https://github.com/mixxxdj/mixxx/issues)
 
 If you would like to help people learn about GSoC, here you will find [flyers](GSoC-Flyers) you can use to spread the word!  
