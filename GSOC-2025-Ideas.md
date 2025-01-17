@@ -27,6 +27,17 @@ A further aspect to handle is, that these libraries, as well as, the AI models i
 * **Difficulty:** Medium 
 * **Size:** 350 h
 
+# Converting Demucs v4 (Hybrid Transformer) AI model to ONNX format
+With Demucs v4 [https://github.com/adefossez/demucs](https://github.com/adefossez/demucs), there is a high quality stem separation model available as OpenSource. But, this is a PyTorch model that cannot be used in a C++ project with support for any kind of acceleration hardware. To allow this, the model needs to be converted to the ONNX format to run in ONNX Runtime.
+This conversion is not trivial, as the DSP functions required for most audio applications are not equivalent in PyTorch and ONNX. In particular, the short-time Fourier transformations STFT/ISTFT must be remodeled in ONNX to enable the automatic ONNX export of PyTorch.
+It must be demonstrated that the exported ONNX model produces equivalent results as the original PyTorch model. Therefore a minimal C/C++ command line program supporting MP3 files and embedding ONNX Runtime and the exported model should be created.
+* **Expected Outcome:** The model runs in ONNX Runtime and generates similar results as the original
+* **Skills:** Basic knowledge of C/C++. Sound experience with the creation of AI models - preferably in ONNX.
+* **Possible Mentor:** Jörg
+* **Difficulty:** Difficult
+* **Size:** 175 h
+
+
 # AI driven STEMS seperator
 
 Currently creation of stem files files is a manual process in preparation of a DJ set. Many DJs can't effort the time and the storage space for extracting stem files. In this project a temporary stem file shall be created on demand from the Mixxx GUI. Part of the project shall be evaluation of already published algorithms. Integration of one of them into the Mixxx analyzer and handling of the caching an the required GUI for this feature. 
