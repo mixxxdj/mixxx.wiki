@@ -8,7 +8,26 @@ of the Mixxx community are accepted. If this is not the case yet, just
 say hello at <https://mixxx.zulipchat.com> and discuss your Ideas and
 discus cases with us.
 
-# AI driven STEMS analyzer
+# Adding an AI infrastructure with cross-platform hardware acceleration
+
+Typical AI applications in the DJ environment (STEM separation, music analysis) require very high computing power. However, as the commercial DJ software DJay Pro demonstrates, it is possible to perform these on modern laptop hardware in real time with high audio quality. This is made possible by the use of the dedicated Neural Processing Unit (NPU) or powerful Graphical Processing Units (GPU).
+As cross-platform software, Mixxx must be able to do this on:
+* macOS (ARM M1/2 with Neural Engine NPU)
+* macOS (x64 with GPU only)
+* Linux with various NPU and GPU solutions from different manufacturers
+* Windows with various NPU and GPU solutions from different manufacturers
+
+Today, there is only one AI framework that supports full hardware acceleration across all these platforms, which is ONNX Runtime ([onnxruntime.ai](onnxruntime.ai)).
+This project is about the integration of ONNX Runtime with ExecutionProviders for CPU (all operating systems), as well as at least one NPU or GPU acceleration solution into Mixxx.
+This project explicitly includes contributions to third-party projects, in particular to the package managers VCPKG and the Linux distribution Debian/Ubuntu, which Mixxx uses to integrate dependencies.
+A further aspect to handle is, that these libraries, as well as, the AI models itself are significiantly larger than the current dependencies that come with Mixxx. This requires the development of suitable solutions for the continuous code integration (CI) and for the distribution to the end users.
+* **Expected Outcome:** ONNX Runtime with ExecutionProviders for CPU (all operating systems), as well as at least one NPU or GPU acceleration solution builds within the Mixxx environment. All changes on third-party code is contributed upstream to the particuar projects.
+* **Skills:** Knowledge of CMake, C++. Basic experience with contributing packages to package managers/Linux distributions.
+* **Possible Mentor:** Jörg
+* **Difficulty:** Medium 
+* **Size:** 350 h
+
+# AI driven STEMS seperator
 
 Currently creation of stem files files is a manual process in preparation of a DJ set. Many DJs can't effort the time and the storage space for extracting stem files. In this project a temporary stem file shall be created on demand from the Mixxx GUI. Part of the project shall be evaluation of already published algorithms. Integration of one of them into the Mixxx analyzer and handling of the caching an the required GUI for this feature. 
 
