@@ -37,6 +37,17 @@ Currently creation of stem files files is a manual process in preparation of a D
 * **Difficulty:** Medium 
 * **Size:** 175 h
 
+# Using The Harmonix Set to automatically evalute the output of our music analyzers 
+The Harmonix Set [https://github.com/urinieto/harmonixset](https://github.com/urinieto/harmonixset) repository contains human annotated labels for 912 Western Pop music tracks. This is a great base to benchmark current and future music analyzers in Mixxx.
+This project is about the automatic execution of the Mixxx Analyzer in a local development environment using all tracks of the Harmonix Set, that are available on the developer's local hard disk and generate a report that visualizes the deviations.
+
+* **Expected Outcome:** A lightweight tool or script that can be executed out-of-the-box on Windows, macOS and Linux.
+* **Skills:** Experience C++ and a common scripting environment like Python
+* **Music files:** The Mixxx project cannot provide the music files, so the students must have a larger number of the music files listed in The Harmonix Set available themselves.
+* **Possible Mentor:** Jörg
+* **Difficulty:** Easy
+* **Size:** 175 h
+
 # Turn table inertia model 
 
 Some Controller mappings have implemented a Spin-Up/Spin-Down to mimic the inertia of a turn table. 
