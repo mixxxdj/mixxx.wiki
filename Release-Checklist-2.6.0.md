@@ -34,6 +34,7 @@ release candidates).
      *   [redaktion@djmag.de](redaktion@djmag.de)
      *   https://mixmag.net/page/contact-mixmag [megan@mixmagmedia.com](megan@mixmagmedia.com) [patrick@mixmagmedia.com](patrick@mixmagmedia.com)
      *   [press@delamar.de](press@delamar.de)
+     *   [editors@musictech.net](editors@musictech.net)
 
 Quelle: delamar
 https://[www.delamar.de](https://www.delamar.de/kontakt/)/kontakt/
