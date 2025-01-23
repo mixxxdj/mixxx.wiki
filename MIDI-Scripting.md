@@ -1366,7 +1366,7 @@ Each `<option>` element defines a specific setting, with attributes such as:
 * `default` (except for `enum`): An default value for the setting.
 
 > [!NOTE]
-> Please note that `label` and `description` both support the marker `:hwbtn:` (e.g: `:hwbtn:SHIFT`) which may be useful to render button's name, as it does in the Mixxx manual.
+> Please note that `label` and `description` both support the marker `:hwbtn:` (e.g: `` :hwbtn:`Shift` ``) which may be useful to render button's name, as it does in the Mixxx manual.
 
 > [!IMPORTANT]
 > The setting type `file` and `color` have been introduced in version 2.6
