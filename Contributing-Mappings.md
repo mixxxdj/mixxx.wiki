@@ -284,7 +284,7 @@ Components JS can take care of these details for you.
 
 Level meters on the controller should match the meters on screen. Red
 LEDs should only be lit when the signal is clipping, indicated by the
-`PeakIndicator` [Control](MixxxControls). Yellow LEDs on the
+`PeakIndicator` [control](MixxxControls) (see `PeakIndicator..` for channels, Main and mic/aux in the [Mixxx manual](https://manual.mixxx.org/latest/chapters/appendix/mixxx_controls.html#control-[ChannelN]-PeakIndicator)). Yellow LEDs on the
 controller's level meters should light up only when the meters on screen
 are in the yellow region.
 
