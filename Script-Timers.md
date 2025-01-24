@@ -200,7 +200,7 @@ need to use a "one shot" timer :
                //if the delayed action is still "programmed" (the timer is still running becaused
                //we may have pressed and release the button twice in the 5 seconds delay), 
                //we first cancel it by stopping the pending timer
-               engine.stopTimer(MyController.mimer);
+               engine.stopTimer(MyController.timer);
                //reflex :
                MyController.timer = 0;
              }
@@ -218,7 +218,7 @@ need to use a "one shot" timer :
 ```
 
 Example 2: We want to implement a button in such a way that if we press
-it loads the selected track, and if we keep it longer, it ejects the
+it loads the selected track, and if we keep it held longer, it ejects the
 track, for this, we need a "one shot" timer.
 
 ``` javascript
