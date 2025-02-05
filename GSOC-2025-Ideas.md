@@ -45,7 +45,7 @@ There are OpenSource music analyzer models available, nanmely https://github.com
 This project is about building an infrastructure that allows Mixxx developers to optimize the analyzer, check the correctness of the results and generate production-ready ONNX models for the Mixxx DJ software in an automated workflow.
 In particular, the process when a user reports a track with incorrectly detected beats/downbeats/phrase-length/phrase-type and we need to optimize the model needs to be implemented. The main focus of this process is to ensure that the optimization for one track does not lead to worse recognition for other tracks.
 * **Skills:** Knowledge of C/C++. Sound experience with the creation of AI models - preferably in ONNX.
-* **Possible Mentor:** 
+* **Possible Mentor:** Daniel Schürmann 
 * **Difficulty:** Difficult
 * **Size:** 175 h
 
