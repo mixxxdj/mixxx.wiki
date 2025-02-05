@@ -32,6 +32,9 @@ IDE you prefer.
 Please check out the [Learning resources](Learning%20resources) page to
 learn about the basics and underlying concepts
 
+In case of code style questions, please consider our [Coding-Guidelines](Coding-Guidelines).
+
+
 ## Core Infrastructure
 
 These are the fundamental building blocks used almost everywhere in
