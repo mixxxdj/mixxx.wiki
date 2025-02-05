@@ -464,6 +464,37 @@ Remember to actually go back and investigate your `TODO`'s :).
 // TODO Make this more general
 ```
 
+### Unused parameters
+
+Unused parameters shall be unnamed in the function definition. They shall still be named in the declaration of the function for documentation purpose in support systems like intelisense. Unused parameters in functions without declarations shall be declared with the `[[maybe_unused]]` attribute. 
+
+**Good:**
+
+```cpp
+// in header 
+void process(const double rate,
+        mixxx::audio::FramePos currentPosition,
+        const std::size_t bufferSize) override;
+
+// in cpp file 
+void CueControl::process(const double,
+        mixxx::audio::FramePos currentPosition,
+        const int) {
+...
+}
+
+// in base class header
+virtual void process([[maybe_unused]] const double rate,
+        [[maybe_unused]] mixxx::audio::FramePos currentPosition,
+        [[maybe_unused]] const std::size_t bufferSize) {
+};
+
+```
+
+Reference: [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#f9-unused-parameters-should-be-unnamed)
+
+Note: In the past we have used `Q_UNUSED`. This shall no longer be used.  
+
 ## C++ Guideline Support Library
 
 Use the [GSL](https://github.com/Microsoft/GSL) when applicable or recommended
