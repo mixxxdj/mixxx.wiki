@@ -194,7 +194,7 @@ remove "snd") to give your USB sound card higher priority than your
 onboard sound card.
 
 To set IRQ priorities manually, see [this
-guide](http://subversion.ffado.org/wiki/IrqPriorities).
+guide (web.archive.org)](https://web.archive.org/web/20230321182838/http://subversion.ffado.org/wiki/IrqPriorities).
 
 ### Disable CPU frequency scaling and using the performance governor
 
