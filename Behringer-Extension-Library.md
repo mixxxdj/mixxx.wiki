@@ -168,6 +168,7 @@ class DeckDefinition {
 class SimpleEffectUnitDefinition {
   midi: object
   feedback: boolean
+  feedbackOnRelease: boolean
   output: object
 }
 ```
@@ -208,6 +209,7 @@ This definition is used for both equalizer and quick effect unit of a deck.
 
 - `midi`: An object of component definitions for the unit. Each definition is a key-value pair for a component of `EqualizerUnit` or `components.QuickEffectUnit` where `key` is the name of the component and `value` is the MIDI address.
 - `feedback`: Enable controller feedback (boolean, optional). When set to `true`, values of the components in this unit are sent to the hardware controller on changes. The address of the MIDI message is taken from the `midi` property of the affected component.
+- `feedbackOnRelease`: Enable controller feedback on button release (boolean, optional). When set to `true`, values of the buttons in this unit are sent to the hardware controller on release, no matter if changed or not. The address of the MIDI message is taken from the `midi` property of the affected component.
 - `output`: Additional output definitions (optional). The structure of this object is the same as the structure of `midi`. Every value change of a component contained in `output` causes a MIDI message to be sent to the hardware controller, using the configured address instead of the component's `midi` property. This option is independent of the `feedback` option.
 
 #### EffectUnitDefinition
@@ -224,13 +226,14 @@ class EffectUnitDefinition {
   unitNumbers: number[]
   midi: object
   feedback: boolean
+  feedbackOnRelease: boolean
   output: object
   sendShiftedFor()
 }
 ```
 
 - `unitNumbers`: As defined by `components.EffectUnit`.
-- `midi`, `feedback`, `output`: same as for [`SimpleEffectUnitDefinition`](#simple-effect-unit-definition).
+- `midi`, `feedback`, `feedbackOnRelease`, `output`: same as for [`SimpleEffectUnitDefinition`](#simpleeffectunitdefinition).
 - `sendShiftedFor`: Type of components that send shifted MIDI messages (optional). When set, all components of this type within this effect unit are configured to send shifted MIDI messages (`sendShifted: true`).
 
 Example:
@@ -351,7 +354,8 @@ classDiagram
   - A `ComponentRegistry` is used internally to manage layers.
   - Only one layer is _active_ at a time.  The `LayerManager` is derived from `Component` and thus knows `shift()` and `unshift()` functions. These are used to switch the active layer.
   - When a component is registered, connections for both input and output are created; input is bound to `LayerManager.input()` which dispatches MIDI messages to the component matching MIDI address and layer.
-  - If an input-only component is configured for `feedback`, a `Publisher` is created providing output for that component.
+  - If a component container is configured for `feedback`, a `Publisher` is created for each contained `Pot` so that its values are sent to the controller.
+  - If a component container is configured for `feedbackOnRelease`, `triggerOnRelease` is enabled for each contained `Button`.
 - The `ComponentRegistry` simplifies association of a component to a named container.
 
 ### `LayerManager`
