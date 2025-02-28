@@ -88,7 +88,8 @@ This is too long for some scratching styles. During this project you need to div
 
 Mixxx allows to assign a Genre to a track. This is currently a free text field that allows different spellings for the same Genre like Hiphop, Hip-Hop or Hip Hop. If you use all of these, you will not see all tracks when filtering. 
 This project shall fix it, by auto-complete the Genre when entering, to genres that are already used for other tracks in the library.
-It shall be also allowed to add additional Genres to a track. This project can be extended by implementing a Tree of Genres for lookup and by auto suggesting a Genre from Discogs.  
+It shall be also allowed to add additional Genres to a track. This project can be extended by implementing a Tree of Genres for lookup and by auto suggesting a Genre from Discogs or MusicBrainz. 
+https://musicbrainz.org/genres 
 
 * **Expected Outcome:** A new auto completer for the Genre edit box
 * **Skills:** Basic SQLite, Basic C++
