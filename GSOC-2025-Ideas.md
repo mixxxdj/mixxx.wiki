@@ -56,7 +56,7 @@ Currently creation of stem files files is a manual process in preparation of a D
 
 * **Expected Outcome:** Playing and remixing of stem files
 * **Skills:** Good understanding of sound processing, C++
-* **Possible Mentor:** Niko
+* **Possible Mentor:** ?
 * **Difficulty:** Medium 
 * **Size:** 175 h
 
