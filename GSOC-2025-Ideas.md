@@ -71,6 +71,28 @@ This project is about the automatic execution of the Mixxx Analyzer in a local d
 * **Difficulty:** Easy
 * **Size:** 175 h
 
+# Streamline Search-possibilities.
+
+To give users to use their track collection optimal, they need all kinds of search possibilities.
+At the moment Mixxx has a lineEdit (with memory to recall previous searches) which converts the input to a sql-query.
+In the library and in the players users can find 'related' tracks, based on similar artist, bpm, key.
+We have some on-going projects (like SearchCrates and a popup FastSearch) to extend the search-engine
+and we started a survey to get a picture of our users concrete wishes.
+This project consists in:
+- streamlining all search-possibilities,
+- making combinations between the different possibilities concrete
+- creating features to help users without database background to create a complex search
+- fine tuning and optimizing searches in speed and result
+- possibility to create a keywords-table to speedup searches
+
+Expected Outcome: 
+An integrated search engine that combines all possibilities to search and store the results in a user-friendly way, according to the results of the user survey.
+Skills:
+Logic in SQL, affinity with music, notions of DJ-ing, C++, lots of enthusiasm.
+Possible Mentor: Evelynne
+Difficulty: Medium
+Size: 175 h (or more depending on the project proposal) 
+
 # Sharp Scratching
 
 Currently crossfader changes are stretched on audio buffer time to avoid pop sounds. 
