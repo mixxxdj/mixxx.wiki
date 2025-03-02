@@ -85,13 +85,12 @@ This project consists in:
 - fine tuning and optimizing searches in speed and result
 - possibility to create a keywords-table to speedup searches
 
-Expected Outcome: 
+* **Expected Outcome:** 
 An integrated search engine that combines all possibilities to search and store the results in a user-friendly way, according to the results of the user survey.
-Skills:
-Logic in SQL, affinity with music, notions of DJ-ing, C++, lots of enthusiasm.
-Possible Mentor: Evelynne
-Difficulty: Medium
-Size: 175 h (or more depending on the project proposal) 
+* **Skills:** Logic in SQL, affinity with music, notions of DJ-ing, C++, lots of enthusiasm.
+* **Possible Mentor:** Evelynne
+* **Difficulty:** Medium
+* **Size:** 175 h (or more depending on the project proposal) 
 
 # Sharp Scratching
 
