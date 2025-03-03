@@ -16,7 +16,7 @@ Due to spam attacks, wiki editing has been restricted. However you are welcome t
 ### Troubleshooting
 
   - [Troubleshooting](Troubleshooting)
-  - [Finding the Mixxx.log file](Finding%20the%20Mixxx.log%20file) can
+  - [Finding the Mixxx.log file](https://github.com/mixxxdj/mixxx/wiki/Finding-the-mixxx.log-file) can
     be helpful when Mixxx isn't working right. Please attach this file
     to bug reports and forum posts when asking for help.
   - [Adjusting Audio Latency](Adjusting%20Audio%20Latency)
