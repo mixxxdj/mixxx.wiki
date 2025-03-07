@@ -37,6 +37,7 @@ release candidates).
      *   [editors@musictech.net](editors@musictech.net)
      *   [contact@musicradar.com](contact@musicradar.com)
      *   [amazona24@amazona.de](amazona24@amazona.de)
+     *   [andre@dj-magazin.de](andre@dj-magazin.de)
 
 Quelle: delamar
 https://[www.delamar.de](https://www.delamar.de/kontakt/)/kontakt/
