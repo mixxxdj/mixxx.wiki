@@ -54,7 +54,7 @@ create an empty build directory. Inside that directory run ```cmake``` with the 
 ```
 $ mkdir build
 $ cd build
-$ cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_OSX_DEPLOYMENT_TARGET= -DCMAKE_GENERATOR=Ninja -DVCPKG_TARGET_TRIPLET=arm64-osx-release -DMIXXX_VCPKG_ROOT=<path to your vcpkg folder>
+$ cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_GENERATOR=Ninja -DVCPKG_TARGET_TRIPLET=arm64-osx-min1100-release -DVCPKG_DEFAULT_HOST_TRIPLET=x64-osx-min1100-release -DMIXXX_VCPKG_ROOT=<path to your vcpkg folder>
 ```
 
 (Note: you will have to substitute the path to your vcpkg folder.)
