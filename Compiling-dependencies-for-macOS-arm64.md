@@ -21,6 +21,7 @@ Clone the [Mixxx vcpkg repository](https://github.com/mixxxdj/vcpkg). This conta
 ```
 $ git clone git@github.com:mixxxdj/vcpkg.git
 $ cd vcpkg
+$ git checkout 2.5
 ```
 
 Run the bootstrap script. This will setup the repository and build the ```vcpkg``` executable, which will be used to download, build and install all of Mixxx dependencies. The install location is inside the vcpkg directory.
