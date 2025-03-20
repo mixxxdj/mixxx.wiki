@@ -32,10 +32,10 @@ $ ./bootstrap-vcpkg.sh
 Once bootstrapped, run vcpkg with the following options:
 
 ```
-$ ./vcpkg --x-install-root=installed --triplet=arm64-osx-release --host-triplet=arm64-osx-release install
+$ ./vcpkg --x-install-root=installed --triplet=arm64-osx-min1100-release --host-triplet=arm64-osx-min1100-release install
 ```
 
-When finished, you will find all compiled dependencies in the folder ```installed/arm64-osx-release```
+When finished, you will find all compiled dependencies in the folder ```installed/arm64-osx-min1100-release```
 
 ## Configure Mixxx build
 
