@@ -9,6 +9,7 @@ Note: These instructions are valid for Mixxx 2.3 onwards.
 
   - [Visual Studio 2022 Community Edition](Visual%20Studio%20Community) or the Visual Studio 2022 Build Tools.
 
+    * Install option: Desktop development with C++ 
     * 'Visual Studio 2019' and 'Visual Studio 2017' are **too old** for building Mixxx, but only because the CMake version that comes with it is too old.
     * 'Visual Studio Code' is **not suitable** for building Mixxx on Windows!
 
