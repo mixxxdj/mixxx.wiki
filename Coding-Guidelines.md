@@ -472,21 +472,21 @@ Unused parameters shall be unnamed in the function definition. They shall still 
 
 ```cpp
 // in header 
-void process(const double rate,
+void process(double rate,
         mixxx::audio::FramePos currentPosition,
-        const std::size_t bufferSize) override;
+        std::size_t bufferSize) override;
 
 // in cpp file 
-void CueControl::process(const double,
+void CueControl::process(double,
         mixxx::audio::FramePos currentPosition,
-        const int) {
+        int) {
 ...
 }
 
 // in base class header
-virtual void process([[maybe_unused]] const double rate,
+virtual void process([[maybe_unused]] double rate,
         [[maybe_unused]] mixxx::audio::FramePos currentPosition,
-        [[maybe_unused]] const std::size_t bufferSize) {
+        [[maybe_unused]] std::size_t bufferSize) {
 };
 
 ```
