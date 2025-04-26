@@ -823,9 +823,9 @@ object.setValue(5); // It looks like a local variable is changed.
 
 ## Function parameters passed by value
 
-We follow the original advice of the ISO C++ Core Guidelines, F.16:
+We follow the [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html#Use_of_const) 
 
-Don't write const for a parameter passed by value. It is a visual clutter with no semantic meaning and can confuse readers.
+Don't write const for a parameter passed by value in declarations. It is a visual noise with no semantic meaning and can confuse readers.
 
 **Bad:**
 
