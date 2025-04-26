@@ -821,6 +821,18 @@ T& object = refObject();
 object.setValue(5); // It looks like a local variable is changed.  
 ```
 
+## function parameters passed by value
+
+We follow the original advice of the ISO C++ Core Guidelines, F.16:
+
+Don't write const for a parameter passed by value. It is a visual clutter with no semantic meaning and can confuse readers.
+
+**Bad:**
+
+```cpp
+void f(const int x); const has no effect on the caller
+```
+
 ## C++17
 
 As of the Mixxx 2.3 release, Mixxx is switching to C++17. We are taking
