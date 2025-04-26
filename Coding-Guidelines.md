@@ -821,7 +821,7 @@ T& object = refObject();
 object.setValue(5); // It looks like a local variable is changed.  
 ```
 
-## function parameters passed by value
+## Function parameters passed by value
 
 We follow the original advice of the ISO C++ Core Guidelines, F.16:
 
@@ -830,7 +830,7 @@ Don't write const for a parameter passed by value. It is a visual clutter with n
 **Bad:**
 
 ```cpp
-void f(const int x); const has no effect on the caller
+void f(const int x); // const has no effect on the caller
 ```
 
 ## C++17
