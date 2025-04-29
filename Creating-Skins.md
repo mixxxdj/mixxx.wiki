@@ -197,7 +197,7 @@ If you want to tweak an existing skin the procedure is the same, except that you
   **Windows**: `C:\Program Files\Mixxx\SKINS`  
   **macOS**: `/Applications/Mixxx.app/Contents/Resources/skins`  
 
-**Note**: Copy an existing folder, otherwise your changes will be overwritten next time you update Mixxx.
+**Note**: Don't change existing skins in the resource directory, otherwise your changes will be overwritten next time you update Mixxx. Copy the skin directory to your [user settings directory](https://manual.mixxx.org/latest/chapters/appendix/settings_directory.html) instead.
 
 # Skin licensing & copyright
 
