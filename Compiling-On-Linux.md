@@ -174,8 +174,14 @@ cmake -DCMAKE_INSTALL_PREFIX=/usr/local -S ~/mixxx -B ~/mixxx/build
 ```
 
 # Compile
+Build all targets, incl. tests:
 ```shell
 cmake --build ~/mixxx/build --parallel `nproc`
+```
+
+Build only the mixxx binary:
+```shell
+cmake --build ~/mixxx/build --parallel --target mixxx `nproc`
 ```
 
 # Install
