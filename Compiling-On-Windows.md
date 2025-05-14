@@ -124,9 +124,9 @@ The build will take some hours.
   The last part of the command "..\\.." means **MIXXX\_REPO** as seen from 
   the cmake build dir (in our case  **MIXXX\_REPO**\build\x64__portable, so two subfolders)
 
-  Set -DDEBUG_ASSERTIONS_FATAL=OFF instead of ON if you need a stable release build - without
+  Set `-DDEBUG_ASSERTIONS_FATAL=OFF` instead of `ON` if you need a stable release build without
   assertions that close Mixxx with error message.
-  This behavior is intended to detect errors quickly, in development builds.
+  This behavior is intended to detect errors quickly in development builds.
 
 4. Once it completes without errors, you can type `cmake --build .` so that it starts building. 
   Depending on your processor, a full build can take from 5 to 20 minutes.
