@@ -174,6 +174,7 @@ cmake -DCMAKE_INSTALL_PREFIX=/usr/local -S ~/mixxx -B ~/mixxx/build
 ```
 
 # Compile
+`--parallel N` specifies the number of CPU cores to be used, `nproc` returns the number of available CPU cores.
 Build all targets, incl. tests:
 ```shell
 cmake --build ~/mixxx/build --parallel `nproc`
@@ -181,7 +182,7 @@ cmake --build ~/mixxx/build --parallel `nproc`
 
 Build only the mixxx binary:
 ```shell
-cmake --build ~/mixxx/build --parallel --target mixxx `nproc`
+cmake --build ~/mixxx/build --target mixxx --parallel `nproc`
 ```
 
 # Install
