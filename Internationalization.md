@@ -191,7 +191,6 @@ This procedure updates Mixxx with translations (*.ts files) that have been contr
     * In bash: <code>for XX in res/translations/mixxx_*.ts; do lrelease -nounfinished $XX -qm ${XX/%.ts/.qm}; done</code>
   * If you are testing a translation and would like untranslated strings to show up as blank, do not give the 'nounfinished' argument to lrelease.
   * Reset all changed *.ts files that have not produced a change in the corresponding *.qm files. They do not contain new translations. This way the git history is significant for changed languages only. 
-  * Commit changes to HEAD
   * Plausibility check ts files to detect Transifex vandalism. 
   * <code>git commit -a -m "Pull latest translations from https://www.transifex.com/mixxx-dj-software/mixxxdj/branchname/. Compile QM files out of TS files that are used by the localized app"</code>
   * Maintain the `res/translations/source_copy_allow_list.tsv` and fix unwanted copies form Transifex. Than tx pull again (continue above) 
