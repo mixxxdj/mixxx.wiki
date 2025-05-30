@@ -38,6 +38,7 @@ release candidates).
      *   [contact@musicradar.com](contact@musicradar.com)
      *   [amazona24@amazona.de](amazona24@amazona.de)
      *   [andre@dj-magazin.de](andre@dj-magazin.de)
+     *   [businessproposals@dexxterclark.com](mailto:businessproposals@dexxterclark.com) www.deejayplaza.com
 
 Quelle: delamar
 https://[www.delamar.de](https://www.delamar.de/kontakt/)/kontakt/
