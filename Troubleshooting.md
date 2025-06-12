@@ -335,6 +335,8 @@ DJ gear.
 
 ## I have some other issue with sound on Windows
 
+For example "Error Opening [sound device] Unanticipated Host Error".
+
 Try different options for the sound API. If the manufacturer of your
 sound card provides an ASIO driver, it is recommended to install that
 and use ASIO. Select which sound API to use in Options \> Preferences \>
