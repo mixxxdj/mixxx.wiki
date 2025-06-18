@@ -95,7 +95,7 @@ For Eclipse 2024-09
     - If not go to Window -\> Show View -\> Project Explorer
     - Close Welcome Window
 
-### For CMake builds (2.3 and newer):
+### For CMake builds (Mixxx 2.3 and newer):
 
   - Install cmake4eclipse via the Eclipse Marketplace
     - Help -\> Eclipse Marketplace...
