@@ -10,6 +10,7 @@ This process is followed when it is time for a minor release to the stable branc
 current release is added automatically. 
     1. Update CMakeLists.txt: Increment VERSION (Looks like `project(mixxx VERSION X.Y.Z)`)
     1. Verify License date in LICENSE, packaging/debian/copyright and packaging/wix/LICENSE.rtf.in 
+    1. In`.github/workflows/release.yml`, update `ACTIVE_VERSIONS` to add the version mapping
 6. Perform Smoke testing with release candidate binaries (Does it launch, does it play music)
     1. macOS 
     2. Ubuntu
