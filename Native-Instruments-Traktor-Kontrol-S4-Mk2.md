@@ -1,0 +1,1 @@
+The **Native Instruments Traktor Kontrol S4 Mk2** is fully supported by Mixxx and described in the [Traktor Kontrol S4 Mk2 page in the Mixxx Manual](https://mixxx.org/manual/latest/hardware/controllers/native_instruments_traktor_kontrol_s4_mk2)
