@@ -1,6 +1,6 @@
 # Registering MIDI Input Handlers From JavaScript
 
-This feature is in planning. It is currently not included in Mixxx.
+This feature is available since Mixxx 2.5.0.
 
 ## Background
 
@@ -96,6 +96,30 @@ property of the Component and the library would provide prototype
 methods for connecting/disconnecting the input handlers. As before,
 input callbacks would use `this.group` and `this.inKey` to refer to a
 ControlObject specified by the Component.
+
+### Solution until native components js integration
+
+While [Components JS](Components%20JS) is at version 0.0 and lacks native integration
+with Input Handlers. A solution that can be used is to connect Input
+Handlers within custom components.
+
+The component:
+```javascript
+MyController.Button = function (group) {
+    this.inputConnection = midi.makeInputHandler(group.midi[0], group.midi[1], this.input.bind(this));
+    components.Button.call(this, group);
+};
+MyController.Button.prototype = new components.Button();
+```
+
+The instantiation
+```javascript
+this.myButton = new MyController.Button({
+    midi: [0x90, 0x04],
+    key: 'some_mixxx_control',
+    type: components.Button.prototype.types.someType,
+});
+```
 
 ## Working with layers
 
