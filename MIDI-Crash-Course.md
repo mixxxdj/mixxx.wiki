@@ -12,7 +12,7 @@ support. It dates back to the 1980s when it was used to make
 synthesizers, samplers, and sequencers communicate. These older devices
 used cables with 5-pin DIN connectors to carry MIDI signals. Most MIDI
 devices today send the MIDI signals over a USB cable. Some modern
-devices can also can use cables with the 5-pin DIN connectors. DJ
+devices can also use cables with the 5-pin DIN connectors. DJ
 controllers with these 5-pin DIN connectors do not ordinarily use them
 to send signals to the computer; they are used to communicate via MIDI
 with other gear and the ability to use MIDI without being plugged into a
