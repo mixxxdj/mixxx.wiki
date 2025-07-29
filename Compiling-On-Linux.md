@@ -121,6 +121,7 @@ To create a development shell for main branch or Mixxx >=2.5 use:
 rm -rf build && \
 guix shell -D mixxx \
     --container \
+    --network \
     --with-commit=libdjinterop=0.21.0 \
     qtbase qtdeclarative qtkeychain-qt6 qtsvg qtshadertools qt5compat libxkbcommon
 ```
