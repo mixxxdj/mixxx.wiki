@@ -743,7 +743,7 @@ softStart(int deck, bool activate, [float factor])
     "-10" (default) means 10x speed in reverse. Positive values like
     "10" also work, thhough then it's spinning forward obviously.
 
-For all three functions there are helper functions to query the current state (added in Mixxx 2.6). These allow mapping complex behavior with just one button **press**, for example switch between brake and softStart depending on play abd brake state.
+For all three trigger functions there are helper functions to query the current state (added in Mixxx 2.6). These allow mapping complex behavior with just one button **press**, for example switch between brake and softStart depending on play and brake state.
 
 ```
 bool isBrakeActive(int deck)
