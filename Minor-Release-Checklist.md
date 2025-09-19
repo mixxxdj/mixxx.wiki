@@ -33,7 +33,9 @@ current release is added automatically.
     1. Create short news blog post. This can be a short copy of the changelog updates.
     1. Update website download page.
 12. Release announcement:
-    1. Discourse is updated automatically after publishing the blog post and visiting it on the website
+    1. Discourse is updated semi-automatically:
+      * After adding the first comment to the blog post on the website, the blog post appears on Discourse too.
+      * Once it appears in Discourse, it should be pinned manually on the start page
     2. Cross-post to Zulip \#announce stream
     4. Optional: Cross-post to Facebook
     5. Optional: Cross-post to Twitter
