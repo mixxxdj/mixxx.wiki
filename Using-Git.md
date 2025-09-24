@@ -134,6 +134,8 @@ Using the `SKIP` var is preferable to using `git commit --no-verify`
 (which also disables the checks) because it won't prevent catching
 other, unrelated issues.
 
+The final code you are planning to submit with a "pull request" will be verified against all hooks and won't be accepted until it fulfills all of them.
+
 **macOS**: GUI-based git clients may [have issues](https://stackoverflow.com/questions/17538460/using-git-pre-commit-hooks-in-context-of-github-client) executing pre-commit hooks.
 
 E.g. with [Atlassian Sourcetree](https://www.sourcetreeapp.com) try installing
