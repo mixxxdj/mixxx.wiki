@@ -45,6 +45,7 @@ here, so don't worry about understanding every detail just yet:
 
 ```javascript
 // Declare the variable for your controller and assign it to an empty object
+// eslint-disable-next-line no-var
 var MyController = {};
 
 // Mixxx calls this function on startup or when the controller
