@@ -253,6 +253,11 @@ ControllerName.functionName = function (_channel, _control, value, _status, _gro
 }
 ```
 
+> [!WARNING]
+> Do not name your MIDI input handler functions `incomingData`. This is a reserved name used internally by Mixxx's controller engine.
+> If you use this name for a regular MIDI input function, it will receive the wrong parameters and not work correctly. Use any other descriptive name for your MIDI input handlers instead (e.g., `handleKnob`, `processButton`, `jogWheelTurn`, etc.).
+
+
 #### System Exclusive messages
 
 Data passed from SysEx messages to functions are, in order:
@@ -263,7 +268,7 @@ Data passed from SysEx messages to functions are, in order:
 Therefore, function definition should look like:
 
 ``` javascript
-ControllerName.inboundSysex = function (data, _length) {
+ControllerName.incomingData = function (data, _length) {
     ...
 }
 ```
