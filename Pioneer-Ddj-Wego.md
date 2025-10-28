@@ -1,3 +1,8 @@
+### Note:
+This is the documentation for https://github.com/mixxxdj/mixxx/pull/1346. Unfortunately that PR went stale, ie. the mapping is not included in any Mixxx release, yet. You can still use this mapping by downloading the xml and js files from that PR's "Files changed" tab.  
+If you plan to adopt that PR in order to get the mapping included finally, please comment there.
+
+
 # Pioneer-DDJ-WeGO
 
 <https://www.pioneerelectronics.com/PUSA/DJ/Controllers/DDJ-WeGO>
