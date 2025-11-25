@@ -1,4 +1,7 @@
-![WOC Logo](https://winterofcode.tech/_next/static/media/wocg.1baf6870.svg)
+<p align="center">
+  <a href="https://winter-of-code-5.devfolio.co/overview">
+  <img src="https://assets.devfolio.co/hackathons/ed52223d4a4746d492fd9b3466aedc59/assets/favicon/32.png" width=50%>
+</p>
 
 <p align="center">
 &nbsp; <br /> 
