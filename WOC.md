@@ -26,6 +26,12 @@ https://github.com/mixxxdj/mixxx/wiki/Bugfix-Workflow
 
 We offer two projects: 
 
+### Spin-Up/Spin-Don effect on Play/Pause
+
+A real turntable is not able to instantly start and stop a track. The tempo increases gradual when pressing play and spins down after pressing pause. This effect has been implement in various controller mappings but is not yet available for GUI controls and keyboard. The project aims to review mapping solutions and move them into the C++ domain of Mixxx.   
+
+* Mentor: @daschuer
+* Skills: First year programming JS and C++
 
 ## Past Year (2025)
 
