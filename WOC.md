@@ -31,18 +31,42 @@ For detailed information on WOC and Mixxx development, consult
 
 ## This Year (2026)
 
-We offer two projects: 
+We offer **two** projects: 
 
 ### Spin-Up/Spin-Down Effect on Play/Pause
 
-A real turntable cannot instantly start and stop a track. The tempo increases gradually when pressing play and spins down after pressing pause. This effect has been implement in various controller mappings but is not yet available for GUI controls and keyboard. The project aims to review existing mapping solutions and move them into the C++ domain of Mixxx.   
+A real turntable cannot instantly start and stop a track. The tempo increases gradually when pressing play and spins down after pressing pause. This effect has been implement in various controller mappings but is not yet available for GUI controls and keyboard. The project aims to review existing mapping solutions and move them into the C++ domain of Mixxx.
+Details: https://github.com/mixxxdj/mixxx/issues/15071 
 
 * Mentor: @daschuer
 * Skills: First-year programming, JS and C++
 
-### Project 2
+### Fader Start 
 
-... TODO 
+Radio DJs are used to start the tracks with the fader only. There shall be no need for touching play/cue/pause. 
+This feature has been implement in various controller mappings but is not yet available for GUI controls. The project aims to review existing mapping solutions and move them into the C++ domain of Mixxx.   
+Details: https://github.com/mixxxdj/mixxx/issues/5587
+
+* Mentor: @daschuer
+* Skills: First-year programming, JS and C++
+
+### Reverb Band Pass Effect
+
+Mixxx has an effect rack with a couple of build in effects. We have a request to integrated a band pass filter with the reverb effect.
+The work requires to analyse how the reverb and the band pass filter works, integrate code and tweak the default parameters for a pleasant effect.    
+Details: https://github.com/mixxxdj/mixxx/issues/12504
+
+* Mentor: @ar-in0
+* Skills: First-year programming
+
+### Formant Effect
+
+Mixxx has an effect rack with a couple of build in effects. This project aims to add a Formant shift effect. A Formant effect can be used to make vocals like chipmunks without changing the pitch. The work requires review of existing Formant filters and implementing it in the Mixxx code base. 
+Details: https://github.com/mixxxdj/mixxx/issues/9300
+
+* Mentor: @ar-in0
+* Skills: Good programming and signal processing knowledge 
+
 
 ### Individual Project 
 
