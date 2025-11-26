@@ -24,9 +24,9 @@ For detailed information on WOC and Mixxx development, consult
 
 ## How to get started
 1. Apply for WOC at Devfolio
-2. Introduce yourself in the Zulip stream: https://mixxx.zulipchat.com/#narrow/stream/109123-introduce-yourself  
+2. Introduce yourself in the Zulip
 3. Tell us which project you are interested in and ask any questions — we will help you set up your development environment an shape your application.  
-4. Make yourself familiar with the the Bugfix Workflow (link above) to prepare contributions.
+4. Make yourself familiar with the the Mixxx Bugfix Workflow to prepare contributions.
 
 ## This Year (2026)
 
