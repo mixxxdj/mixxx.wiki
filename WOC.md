@@ -19,7 +19,8 @@
 If you are interested, go ahead and get in contact with us via a **new** topic in our [Introduce Yourself](https://mixxx.zulipchat.com/#narrow/stream/109123-introduce-yourself) Zulip stream. 
 
 For detailed information on WOC and Mixxx development, consult 
-- Winter of Code overview: https://winter-of-code-5.devfolio.co/overview  
+- Winter of Code overview: https://winter-of-code.tech/
+- Winter of Code applictaion: https://winter-of-code-5.devfolio.co/overview  
 - Mixxx Bugfix Workflow: https://github.com/mixxxdj/mixxx/wiki/Bugfix-Workflow  
 
 ## How to get started
