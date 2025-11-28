@@ -14,7 +14,7 @@
 
 **Do you want to use your passion for music and learn programming in a free and open-source software (FOSS) project during the Winter of Code, organized by GDG On Campus IIIT Kalyani?**
 
-... than you are well suited in the Mixxx project. We offer small tasks, that can be done even with limited experience, intended to help you to practice and improve you coding skills and become an active contributor in the Mixxx community. 
+Through the Mixxx project we offer small tasks that can be done even with limited experience. We intend to help you to practice and improve your coding skills and become an active contributor in the Mixxx community. 
 
 If you are interested, go ahead and get in contact with us via a **new** topic in our [Introduce Yourself](https://mixxx.zulipchat.com/#narrow/stream/109123-introduce-yourself) Zulip stream. 
 
@@ -26,12 +26,12 @@ For detailed information on WOC and Mixxx development, consult
 ## How to get started
 1. Apply for WOC at Devfolio
 2. Introduce yourself in the Zulip
-3. Tell us which project you are interested in and ask any questions — we will help you set up your development environment an shape your application.  
+3. Tell us which project you are interested in and ask any questions â€” we will help you set up your development environment an shape your application.  
 4. Make yourself familiar with the the Mixxx Bugfix Workflow to prepare contributions.
 
 ## This Year (2026)
 
-We offer **two** projects: 
+We offer **two** projects from the four listed below:
 
 ### Spin-Up/Spin-Down Effect on Play/Pause
 
@@ -52,20 +52,19 @@ Details: https://github.com/mixxxdj/mixxx/issues/5587
 
 ### Reverb Band Pass Effect
 
-Mixxx has an effect rack with a couple of build in effects. We have a request to integrated a band pass filter with the reverb effect.
-The work requires to analyse how the reverb and the band pass filter works, integrate code and tweak the default parameters for a pleasant effect.    
+Mixxx has an effect rack with a couple of built-in effects. We have a request to integrate a band pass filter with the reverb effect. The work requires to analyse how the reverb and the band pass filter works, integrate code and tweak the default parameters for a pleasant effect.    
 Details: https://github.com/mixxxdj/mixxx/issues/12504
 
 * Mentor: @ar-in0
-* Skills: First-year programming
+* Skills: First-year programming, C++
 
 ### Formant Effect
 
-Mixxx has an effect rack with a couple of build in effects. This project aims to add a Formant shift effect. A Formant effect can be used to make vocals like chipmunks without changing the pitch. The work requires review of existing Formant filters and implementing it in the Mixxx code base. 
+Mixxx has an effect rack with a couple of built-in effects. This project aims to add a Formant shift effect. A Formant effect can be used to make vocals like chipmunks without changing the pitch. The work requires review of existing Formant filters and implementing it in the Mixxx code base. 
 Details: https://github.com/mixxxdj/mixxx/issues/9300
 
 * Mentor: @ar-in0
-* Skills: Good programming and signal processing knowledge 
+* Skills: Good programming (C++) and signal processing knowledge 
 
 
 ### Individual Project 
