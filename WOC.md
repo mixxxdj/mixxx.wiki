@@ -35,7 +35,7 @@ We offer **two** projects from the four listed below:
 
 ### Spin-Up/Spin-Down Effect on Play/Pause
 
-A real turntable cannot instantly start and stop a track. The tempo increases gradually when pressing play and spins down after pressing pause. This effect has been implement in various controller mappings but is not yet available for GUI controls and keyboard. The project aims to review existing mapping solutions and move them into the C++ domain of Mixxx.
+A real turntable cannot instantly start and stop a track. The tempo increases gradually when pressing play and spins down after pressing pause. This effect has been implemented in various controller mappings but is not yet available for GUI controls and keyboard. The project aims to review existing mapping solutions and move them into the C++ domain of Mixxx.
 Details: https://github.com/mixxxdj/mixxx/issues/15071 
 
 * Mentor: @daschuer
