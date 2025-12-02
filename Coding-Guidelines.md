@@ -578,6 +578,14 @@ that is defined in `<QtGlobal>`.
   class Cue;
   ```
 
+#### Include strategy
+
+* Utilize forward declarations to move include statements form header files to cpp files to minimize dependencies.   
+* Use the wrapper includes mentioned in the Qt and C++ standard library documentation.
+* Make all headers compile independently. 
+
+"Include What You Use" IWYU is helpful to find unused and missing includes, but don't apply all suggestions blindly violating the rules above.
+
 ### Class Declaration
 
 The declaration of methods and member variables for classes should be
