@@ -7,7 +7,7 @@ rule to follow is this:
 **Try to make your code blend in with the existing code.**
 
 Stick closely to the 
-[CppCoreGuidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines)
+[C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines)
 and follow its recommendations unless otherwise noted below. It has been written
 by very active members of the C++ committee. We also recommend
 to take a look at the 
