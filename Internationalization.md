@@ -73,7 +73,7 @@ A glossary makes the translation process much easier for translators as terms ha
 
 TM systems promote quality and consistency. They provide automatic suggestions based on similarities between source strings, allowing translators to leverage previous translations. Translators can use TM suggestions or adjust them to create new, more contextually appropriate translations.
 
-  * [Mixxx TM](https://www.transifex.com/projects/p/mixxxdj/) - The available TM entries are under the ‘suggestions’ tab of each translatable string of your language.
+  * [Mixxx TM](https://app.transifex.com/mixxx-dj-software/mixxxdj) - The available TM entries are under the ‘suggestions’ tab of each translatable string of your language.
   * [MyMemory](http://mymemory.translated.net/) - The world largest collaborative translation archive.
 
 ### Online Translation and Dictionaries
@@ -156,7 +156,9 @@ sudo pip install transifex-client</code>
 
 ### Updating translation templates
 
-This procedure extracts translatable strings from Mixxx's code into QT template files (*.ts) so that Transifex' interface can present the most current strings to translators. Check the required [user permissions on Transifex](https://docs.transifex.com/teams/understanding-user-roles).
+This procedure extracts translatable strings from Mixxx's code into a QT template file (mixxx.ts) so that Transifex' interface can present the most current strings to translators. It contains the original text as "source" and a "context" string used as a key for looking up translations at runtime. The "location" with source file name and line number is a translator information that disappears in the final product.
+
+Check the required [user permissions on Transifex](https://help.transifex.com/en/articles/6223416-understanding-user-roles).
 
   * **Make a clean checkout of the Mixxx code branch you are in. NO EXCEPTIONS**
   * Update source template
@@ -203,7 +205,8 @@ This procedure updates Mixxx with translations (*.ts files) that have been contr
 
 ## Git & Merging
 
-The following files should be excluded when merging between release or development branches:
+There is no need to do anything during merge with translations just revert all changes in res/translations/
+Namely the following files should be excluded when merging between release or development branches:
   * _/res/translations/*.ts_
   * _/res/translations/*.qm_
 
