@@ -39,9 +39,8 @@ release candidates).
      *   [amazona24@amazona.de](amazona24@amazona.de)
      *   [andre@dj-magazin.de](andre@dj-magazin.de)
      *   [businessproposals@dexxterclark.com](mailto:businessproposals@dexxterclark.com) www.deejayplaza.com
+     *   [press@delamar.de](mailto:press@delamar.de)
      *   [ben@magneticmag.com](mailto:ben@magneticmag.com) Ben Lepper @ magneticmag.com
-Quelle: delamar
-https://[www.delamar.de](https://www.delamar.de/kontakt/)/kontakt/
 7. [ ] Update files from Git log 
     1. credits in `src/dialog/dlgabout.cpp`
     2. CHANGELOG.md
