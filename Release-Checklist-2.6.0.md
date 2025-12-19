@@ -39,7 +39,7 @@ release candidates).
      *   [amazona24@amazona.de](amazona24@amazona.de)
      *   [andre@dj-magazin.de](andre@dj-magazin.de)
      *   [businessproposals@dexxterclark.com](mailto:businessproposals@dexxterclark.com) www.deejayplaza.com
-
+     *   [ben@magneticmag.com](mailto:ben@magneticmag.com) Ben Lepper @ magneticmag.com
 Quelle: delamar
 https://[www.delamar.de](https://www.delamar.de/kontakt/)/kontakt/
 7. [ ] Update files from Git log 
