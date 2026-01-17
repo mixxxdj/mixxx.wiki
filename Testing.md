@@ -7,6 +7,8 @@ Besides sharing your experience, it's often required to inspect log files fro te
 We try to ensure that upgrading to new versions does not interfere with settings from older versions, but we might not catch every potential issue immediately. Before switching from a stable release of Mixxx to a development version, it is recommended to make a backup copy of your settings and library database, as well as your controller mappings and track waveforms (if you chose to store them).  
 You can backup all that by copying this whole folder:  
 
+Note: as of version 2.5 there is a shortcut button to open the user data directory at the bottom of Preferences -> Library.   
+
 **Linux**  
 `~/.mixxx/`  
 Note: make sure you have 'Show hidden files' enabled in your file manager
