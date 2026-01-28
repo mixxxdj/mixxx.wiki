@@ -27,17 +27,6 @@ A further aspect to handle is, that these libraries, as well as, the AI models i
 * **Difficulty:** Medium 
 * **Size:** 350 h
 
-# Converting Demucs v4 (Hybrid Transformer) AI model to ONNX format
-With Demucs v4 [https://github.com/adefossez/demucs](https://github.com/adefossez/demucs), there is a high quality stem separation model available as OpenSource. But, this is a PyTorch model that cannot be used in a C++ project with support for any kind of acceleration hardware. To allow this, the model needs to be converted to the ONNX format to run in ONNX Runtime.
-This conversion is not trivial, as the DSP functions required for most audio applications are not equivalent in PyTorch and ONNX. In particular, the short-time Fourier transformations STFT/ISTFT must be remodeled in ONNX to enable the automatic ONNX export of PyTorch.
-It must be demonstrated that the exported ONNX model produces equivalent results as the original PyTorch model. Therefore a minimal C/C++ command line program supporting MP3 files and embedding ONNX Runtime and the exported model should be created.
-* **Expected Outcome:** The model runs in ONNX Runtime and generates similar results as the original
-* **Skills:** Basic knowledge of C/C++. Sound experience with the creation of AI models - preferably in ONNX.
-* **Possible Mentor:** Jörg
-* **Difficulty:** Difficult
-* **Size:** 175 h
-
-
 # AI music analyzer to detect Beats, Downbeats, Phrases
 
 While Mixxx has a solid analyzer for beat/tempo detection, it is traditionally DSP-based, while the state of the art has moved to a hybrid approach of AI models that include some DSP routines for data pre-processing. Commercial DJ software with such AI music analyzers (DJay Pro, DJ Studio) demonstrates virtually always perfect beat recognition in DJ Medien's tests, even on challenging tracks with a variety of tempo changes.
@@ -49,18 +38,7 @@ In particular, the process when a user reports a track with incorrectly detected
 * **Difficulty:** Difficult
 * **Size:** 175 h
 
-
-# AI driven STEMS seperator
-
-Currently creation of stem files files is a manual process in preparation of a DJ set. Many DJs can't effort the time and the storage space for extracting stem files. In this project a temporary stem file shall be created on demand from the Mixxx GUI. Part of the project shall be evaluation of already published algorithms. Integration of one of them into the Mixxx analyzer and handling of the caching an the required GUI for this feature. 
-
-* **Expected Outcome:** Playing and remixing of stem files
-* **Skills:** Good understanding of sound processing, C++
-* **Possible Mentor:** ?
-* **Difficulty:** Medium 
-* **Size:** 175 h
-
-# Using The Harmonix Set to automatically evalute the output of our music analyzers 
+# Using The Harmonix Set to automatically evaluate the output of our music analyzers 
 The Harmonix Set [https://github.com/urinieto/harmonixset](https://github.com/urinieto/harmonixset) repository contains human annotated labels for 912 Western Pop music tracks. This is a great base to benchmark current and future music analyzers in Mixxx.
 This project is about the automatic execution of the Mixxx Analyzer in a local development environment using all tracks of the Harmonix Set, that are available on the developer's local hard disk and generate a report that visualizes the deviations.
 
@@ -117,20 +95,6 @@ https://musicbrainz.org/genres
 * **Possible Mentor:** Daniel Schürmann
 * **Difficulty:** Easy 
 * **Size:** 90 h
-
-
-# Resample options
-
-Mixxx uses a linear resample when scratching. This is blazing fast, but the sound can be improved. 
-Here Mixxx should provide more resample options. This project involves to review the already used resample libraries RubberBand and Soundtouch and compare them with other candidates. The one with the best Sound/CPU load trade of shall be selected. Make sure that it supports on the fly changing of the sample rate without artefacts. This project may also involve to contribute a missing feature to such library.  
-
-https://github.com/mixxxdj/mixxx/issues/9328
-
-* **Expected Outcome:** Optional replacement of the linear resampler.
-* **Skills:** Good understanding of sound processing, C++
-* **Possible Mentor:** Daniel Schürmann 
-* **Difficulty:** Easy
-* **Size:** 175 h
 
 # Something Else\!
 
