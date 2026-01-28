@@ -23,20 +23,28 @@
 
 For more details read our [Google Summer of Code Advice](gsocadvice) and get in contact with us via a **new** topic in our [Introduce Yourself](https://mixxx.zulipchat.com/#narrow/stream/109123-introduce-yourself) Zulip stream. 
 
-## This Year (2025)
+## This Year (2026)
 
-Mixxx has been accepted for GSoC 2025.  
+Mixxx has applied for GSoC 2026.  
 
 Like last year, ambitious students and developers can contribute to Mixxx or mentor a project, if they are aged 18 or above. The project length is flexible and can be adjusted for small ~90 hours, medium ~175 hours or larger ~350 hours projects. These hours can be timed into a 22 week period. 
 
 We prefer medium sized projects, consisting of smaller tasks that make a difference to our users. This way you will get familiar with Mixxx's code base, C++ and our community at the whole. 
 
-The list of suggested projects can be found here: **[GSoC 2025 Ideas](GSOC-2025-Ideas)** 
+The list of suggested projects can be found here: **[GSoC 2026 Ideas](GSOC-2026-Ideas)** 
 For more inspiration you may crawl our [GitHub Issues](https://github.com/mixxxdj/mixxx/issues)
 
 If you would like to help people learn about GSoC, here you will find [flyers](GSoC-Flyers) you can use to spread the word!  
 
 ## Past Years
+
+### 2025
+
+Mixxx has successful mentored thee projects 
+
+* [Converting Demucs v4 (Hybrid Transformer) AI model to ONNX format](https://mixxx.org/news/2025-10-27-gsoc2025-demucs-to-onnx-dhunstack) by Anmol Mishra
+* [Multi-Genre & Autocompletion Support Implementation](https://mixxx.org/news/2025-08-13-gsoc2025-report-antoniogiordano) by Antonio Giordano
+* [Resampling Options for Mixxx](https://mixxx.org/news/2025-08-04-gsoc-2025-report-armaan-chowfin) by Armaan Chowfin
 
 ### 2024
 
