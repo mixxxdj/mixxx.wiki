@@ -455,6 +455,7 @@ If, for whatever reason, you need to do this maually, here's how:
 
         update track_locations set directory = replace (directory, '/old/path/DJ/Music/', '/new/path/DJ/Music/');
         update track_locations set location = replace (location, '/old/path/DJ/Music/', '/new/path/DJ/Music/');
+        update directories set directory = replace (directory, '/old/path/DJ/Music/', '/new/path/DJ/Music/');
 
     where the old and new paths point to your corresponding music folders. 
 6.  Then hit `Run SQL`. The above statements will replace all instances
