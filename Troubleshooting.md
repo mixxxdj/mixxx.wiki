@@ -439,9 +439,8 @@ explicitly tell Mixxx where to look for resources with the
 
 ## How can I move my music to another folder or hard drive without losing information like BPM or cue points?
 
-Unfortunately, this does not yet work automagically but needs some
-manual fiddling with the music configuration files. Here is one way of
-doing it:
+This can be achieved with the Relink functionality in Preferences --> Library. It also works cross-platform, like when migrating the Mixxx database from your current operating system to Windows, macOS or Linux.
+If, for whatever reason, you need to do this maually, here's how:
 
 1.  **Backup your mixxx configuration files** (under Linux, this is
     `.mixxx/` in the home folder)
