@@ -49,39 +49,48 @@ This project is about the automatic execution of the Mixxx Analyzer in a local d
 * **Difficulty:** Easy
 * **Size:** 175 h
 
-# Streamline Search-possibilities.
+# Graphical representation of BPM and Musical Keys in the waveform
 
-To give users to use their track collection optimal, they need all kinds of search possibilities.
-At the moment Mixxx has a lineEdit (with memory to recall previous searches) which converts the input to a sql-query.
-In the library and in the players users can find 'related' tracks, based on similar artist, bpm, key.
-We have some on-going projects (like SearchCrates and a popup FastSearch) to extend the search-engine
-and we started a survey to get a picture of our users concrete wishes.
-This project consists in:
-- streamlining all search-possibilities,
-- making combinations between the different possibilities concrete
-- creating features to help users without database background to create a complex search
-- fine tuning and optimizing searches in speed and result
-- possibility to create a keywords-table to speedup searches
+Nowadays DJs depend more and more on visual information and metadata than on their ears and knowledge of music/tracks. Features that once were gimmicks or nice-to-haves became for a lot of DJs relying info, for others crucial.
+Information as BPM and Musical Key is displayed as an one-value-field showing the most occuring / average value.
+This project is about displaying the complete detailed information.
+Goals: 
+* BPM is now displayed as a single value, while the analysis results in a detailed overview of the beat positions, a consistent graphical representaion of the analysed BPMvalues (eg with use of Savitzky-Golay filter) as an optional overlay in the waveform. In this way the DJ will be able to see the BPM changes (Break, bridge, intermezzo) and the correct values in the waveform.
+* Musical KEY is now displayed a single value while the analysis results in a detailed list of KEYS, eg refrain, bridge, break, instrumental break, intermezzo can have a different (not displayed) key. The DJ should have the option to view a graphical representation of the musical Keys in the waveform.
+* As the BPM & Key representation in the waveform require a points in the waveform where the values change, these points should be showed on the waveform as POIs (Points of Interest): BPM-Change-Points & Key-Change-Points, the DJ should have the possibility to display these points, and eventually create hotcues, loops, beatjumps ... based on the position of these points.
+* The data to create the graphical representation of BPM-curve, Musical KEY-curve and POIs needs to be saved in an interchangeable format for easy recreation on other systems, other CMRT (see other GSoC idea)
 
-* **Expected Outcome:** 
-An integrated search engine that combines all possibilities to search and store the results in a user-friendly way, according to the results of the user survey.
-* **Skills:** Logic in SQL, affinity with music, notions of DJ-ing, C++, lots of enthusiasm.
-* **Possible Mentor:** Evelynne
+* **Expected Outcome:** A new visual representation of changing keys and BPMs. 
+* **Skills:** Experience C++ and user interface design, OpenGL 
+* **Possible Mentor:** Evelynne, Daniel 
 * **Difficulty:** Medium
-* **Size:** 175 h (or more depending on the project proposal) 
-
-# Sharp Scratching
-
-Currently crossfader changes are stretched on audio buffer time to avoid pop sounds. 
-This is too long for some scratching styles. During this project you need to dive into the audio engine code find the code that is responsible for crossfading and make it independent from the audio buffer size. 
-
- https://github.com/mixxxdj/mixxx/issues/8899 https://github.com/mixxxdj/mixxx/issues/11253
-
-* **Expected Outcome:** Cut type crossfader curve, suitable for scratching.
-* **Skills:** Good understanding of sound processing, C++
-* **Possible Mentor:** Daniel Schürmann
-* **Difficulty:** Medium 
 * **Size:** 175 h
+
+# Cannonical Master Release Track based on the complete Chroma-Fingerprint of the track
+
+First step in the process to share advanced DJ-metadata. This is a combined Project with MetaBrains to implement a subcluster for Cannonical Master Release Track. First step in the process to share advanced DJ-metadata.
+
+At the moment the link between AcoustId and the MusicBrainsDatabase has a shortage: Tracks with a different mastering are linked to the same AcoustId resulting in the same MBID (MusicBrainsID) for different versions/masterings of the same track. 
+In this project we want to solve this issue by creating sub-clusters clustering the same masterings in the parent MBID-cluster.
+* Herefore we need to use the complete Chromaprint-Fingerprint to identify and distinguish the different masterings of a track (Cannonical Master Release Track) eg the 'Original Album'-Mastering, '7inch'-mastering, 'best of'-mastering, 'streaming'-mastering, 'video'-mastering, 'Various Artists Album'-mastering.
+* In the Mixxx-analysis procedure we need to calculate the complete Chromaprint-Fingerprint and save it in a new table in the the MixxxDB together with the FingerprintDATE, Offset (pregap) and MBID.
+* If the user accepts (preferences) to use & share information anonymously from/with MB, the complete fingerprint in combination with other metadata is shared/compared with information in the MBDB. If the CMRT-sub cluster (CMRT) with the complete fingerprint is already present, the offset can be calculated (pregap) and needs to be saved. 
+
+Goals: 
+* Add a new table in the MixxxDB with advanced trackmetadata (complete Chromaprint-Fingerprint..)
+* Find exact doubles in the collection of the user (based on complete fingerprint)
+
+Future features based on this project:
+* Upgrade versions in the collection (eg replace a lossy version with the lossless verwion of the same mastering)
+* Add a new sub-clusteringsystem based on the complete Chromaprint-fingerprint in the MusicBrainsDB
+* Expand the current MusicBrainsLookup in Mixxx to retrieve and save the advanced Metadata.
+* Interchange advanced DJ-metadata through the MBDB (BPM, Musical Key...)
+
+* **Expected Outcome:** A new visual representation of changing keys and BPMs. 
+* **Skills:** Experience C++ and Database Postgres Sqlite 
+* **Possible Mentor:** Evelynne, Daniel 
+* **Difficulty:** Medium
+* **Size:** 175 h  (or more depending on the project proposal)
 
 # Auto completion for the Genre track metadata
 
