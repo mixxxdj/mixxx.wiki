@@ -118,6 +118,20 @@ The project focuses on two key areas:
 * **Difficulty:** Medium 
 * **Size:** 350 h
 
+# Replace the outdated portmidi library in Mixxx by libremidi
+Since the begining, Mixxx uses portmidi [https://github.com/PortMidi/portmidi](https://github.com/PortMidi/portmidi) to implement the low-level MIDI communcation over USB. This cross-platform library is written in C and has a very limited feature set.
+With the upcomming of the [MIDI 2.0](https://en.wikipedia.org/wiki/MIDI_2.0) standard, Mixxx needs to switch to another libray for MIDI communication. The library of choice is [https://github.com/celtera/libremidi](https://github.com/celtera/libremidi), a cross-platform MIDI library written in modern C++. libremidi offers not only MIDI and MIDI 2.0 on all platforms, but also much more sophisticated support features for device detection and hot-plugging.
+As there are hundreds of MIDI mappings for Mixxx out in the field, the main point of this work is to achieve 100% compatibility. This project is not about using the new features of libremidi yet.
+The project should start with improving the automatic test cases for MIDI. Once this is done, the library change itself should be done.
+
+* **Expected Outcome:** A fully compatible Midi implementation using libremidi, with compatibility proven by systematic tests 
+* **Skills:** Experience in C++ and accessing USB-MIDI devices
+* **Hardware:** The Mixxx project cannot provide hardware. The student must own at least one USB-MIDI device, preferable a DJ controller.
+* **Computer:** The student should have access to computers of at least two of the Mixxx supported platforms: Linux, macOS or Windows
+* **Possible Mentor:** Jörg
+* **Difficulty:** Medium
+* **Size:** 175 h
+
 # Something Else\!
 
 As always with Summer of Code, you aren't limited to the suggestions
