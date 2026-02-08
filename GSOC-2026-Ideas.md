@@ -103,6 +103,21 @@ https://musicbrainz.org/genres
 * **Difficulty:** Easy 
 * **Size:** 90 h
 
+# Rebuild the LateNight theme in QML
+
+As we continue our work to rebuild the Mixxx UI in QML and aim to delivering a fresh user experience, we also aim to rebuild our iconic LateNight theme in QML. This will let users who prefer the classic look return to the familiar 2.x experience.
+
+The project focuses on two key areas:
+- Rebuilding all components, using the legacy components using our QWidget rendering stack, with the XML definition and style sheet serving as reference for acceptance criteria.
+- Extend the C++/QML API for needed behaviour.
+- Collaborating with other maintainers to develop the core theme-loading system, enabling future custom themes managed by individuals or the community.
+
+* **Expected Outcome:** A LateNight QML theme.
+* **Skills:** Basic QML and Basic C++
+* **Possible Mentor:** Antoine
+* **Difficulty:** Medium 
+* **Size:** 350 h
+
 # Something Else\!
 
 As always with Summer of Code, you aren't limited to the suggestions
