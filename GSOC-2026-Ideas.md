@@ -76,16 +76,14 @@ In this project we want to solve this issue by creating sub-clusters clustering 
 * In the Mixxx-analysis procedure we need to calculate the complete Chromaprint-Fingerprint and save it in a new table in the the MixxxDB together with the FingerprintDATE, Offset (pregap) and MBID.
 * If the user accepts (preferences) to use & share information anonymously from/with MB, the complete fingerprint in combination with other metadata is shared/compared with information in the MBDB. If the CMRT-sub cluster (CMRT) with the complete fingerprint is already present, the offset can be calculated (pregap) and needs to be saved. 
 
-Goals: 
-* Add a new table in the MixxxDB with advanced trackmetadata (complete Chromaprint-Fingerprint..)
-* Find exact doubles in the collection of the user (based on complete fingerprint)
-
-Future features based on this project:
-* Upgrade versions in the collection (eg replace a lossy version with the lossless verwion of the same mastering)
-* Add a new sub-clusteringsystem based on the complete Chromaprint-fingerprint in the MusicBrainsDB
-* Expand the current MusicBrainsLookup in Mixxx to retrieve and save the advanced Metadata.
-* Interchange advanced DJ-metadata through the MBDB (BPM, Musical Key...)
-
+* **Expected Outcome:**
+  * Add a new table in the MixxxDB with advanced trackmetadata (complete Chromaprint-Fingerprint..)
+  * Find exact doubles in the collection of the user (based on complete fingerprint)
+* **Future featurese:**
+  * Upgrade versions in the collection (eg replace a lossy version with the lossless verwion of the same mastering)
+  * Add a new sub-clusteringsystem based on the complete Chromaprint-fingerprint in the MusicBrainsDB
+  * Expand the current MusicBrainsLookup in Mixxx to retrieve and save the advanced Metadata.
+  * Interchange advanced DJ-metadata through the MBDB (BPM, Musical Key...)
 * **Expected Outcome:** A new visual representation of changing keys and BPMs. 
 * **Skills:** Experience C++ and Database Postgres Sqlite 
 * **Possible Mentor:** Evelynne, Daniel 
