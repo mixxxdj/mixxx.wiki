@@ -136,7 +136,7 @@ The project should start with improving the automatic test cases for MIDI. Once 
 
 # Test our controller scripting libraries using Fuzzing
 Mixxx contains several JavaScript libraries (like [https://github.com/mixxxdj/mixxx/blob/main/res/controllers/midi-components-0.0.js](https://github.com/mixxxdj/mixxx/blob/main/res/controllers/midi-components-0.0.js)) which allow a wide area of inputs and complex decision trees. Fuzzing seems to be a promissing method to detect flaws in these libraries. 
-Googles https://github.com/google/oss-fuzz might be a good patform for such a setup.
+Googles https://github.com/google/oss-fuzz might be a good platform for such a setup.
 
 * **Expected Outcome:** A working Fuzzing setup for all JavaScript libraries in the Mixxx controller code and the proper fix of some detect bugs
 * **Skills:** Practical experience with Fuzzing and systematic software testing
