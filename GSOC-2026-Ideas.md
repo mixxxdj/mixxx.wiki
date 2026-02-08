@@ -139,7 +139,7 @@ Mixxx contains several JavaScript libraries (like [https://github.com/mixxxdj/mi
 Googles https://github.com/google/oss-fuzz might be a good patform for such a setup.
 
 * **Expected Outcome:** A working Fuzzing setup for all JavaScript libraries in the Mixxx controller code and the proper fix of some detect bugs
-* **Skills:** Experience with Fuzzing and systematic software testing
+* **Skills:** Practical experience with Fuzzing and systematic software testing
 * **Possible Mentor:** tbd.
 * **Difficulty:** Medium
 * **Size:** 175 h
