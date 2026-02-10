@@ -93,15 +93,26 @@ In this project we want to solve this issue by creating sub-clusters clustering 
 
 # Auto completion for the Genre track metadata
 
-Mixxx allows to assign a Genre to a track. This is currently a free text field that allows different spellings for the same Genre like Hiphop, Hip-Hop or Hip Hop. If you use all of these, you will not see all tracks when filtering. 
-This project shall fix it, by auto-complete the Genre when entering, to genres that are already used for other tracks in the library.
-It shall be also allowed to add additional Genres to a track. This project can be extended by implementing a Tree of Genres for lookup and by auto suggesting a Genre from Discogs or MusicBrainz. 
-https://musicbrainz.org/genres 
+Mixxx allows to assign a Genre to a track. This is currently a free text field that allows different spellings for the same Genre like Hiphop, Hip-Hop or Hip Hop. If you use all of these, you will not see all tracks when filtering. This project shall fix it. 
+
+We have started this project last year and did some important steps regarding requirement engineering and data modeling. We initially underestimated the required work, so we have decided to split it up. The first phase ended with a working prototype not merged into the Mixxx source code.
+
+This year we like to revise the requirement and decision by testing the prototype and start over making use of the good foundation we have created.    
+
+The project may feature 
+ * auto-complete the Genre when entering
+ * add multiple Genres to a track
+ * Backed up by an N-N genres relationship tree/net 
+ * Genre Import from Discogs and [MusicBrainz](https://musicbrainz.org/genres) 
+
+It is up to the contributor to focus on one ore more topic that the project scope is kept small and the goal code get merged.  
+
+[Last years project description](https://github.com/mixxxdj/mixxx/issues/14897) 
 
 * **Expected Outcome:** A new auto completer for the Genre edit box
-* **Skills:** Basic SQLite, Basic C++
+* **Skills:** Basic SQLite, Good C++
 * **Possible Mentor:** Daniel Schürmann
-* **Difficulty:** Easy 
+* **Difficulty:** Medium 
 * **Size:** 90 h
 
 # Rebuild the LateNight theme in QML
