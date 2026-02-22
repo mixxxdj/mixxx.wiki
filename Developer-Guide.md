@@ -57,7 +57,7 @@ see them in other sections.
     decoding)
   - [Analysers (beat detection, key detection, waveform analysis,
     replaygain, etc.)](developer_guide_analysers)
-  - [Sync Lock](developer_guide_synclock)
+  - [Sync Lock](Developer-Guide-SyncLock)
   - Vinyl Control
   - Controllers (MIDI, HID,
     etc.)
