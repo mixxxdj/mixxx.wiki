@@ -1,8 +1,8 @@
 # Introduction to Mixxx's Engine
 
 The mixing engine is the part of Mixxx that is in charge of resampling,
-amplifying, clipping, and mixing the audio from decks and samplers into
-a main and headphone output.
+amplifying, and mixing the audio from decks and samplers into a main,
+headphone, and booth output.
 
 # The Callback Thread
 
@@ -96,8 +96,8 @@ processing hooked up.
 `SoundManager` calls `EngineMixer` directly to request that the next
 buffer of audio be generated.
 
-`EngineMixer`, like most engine classes, is an `EngineObject` and all
-of its interesting work is done in its `process` method.
+`EngineMixer` inherits from `QObject` and `AudioSource`. Its core work
+is done in its `process` method.
 
 ## Adding Channels
 
@@ -112,13 +112,13 @@ deals with stereo audio.
 `EngineMixer` supports mixing multiple streams of audio together. To
 add a channel of audio to `EngineMixer` you must create an
 `EngineChannel` class that represents your channel of audio. For
-example, decks use the `EngineDeck`, samplers use the `EngineSampler`
-class, and microphones use the `EngineMicrophone` class. All 3 of these
-are children of `EngineChannel`. To add a sampler or deck or microphone
+example, decks and samplers both use the `EngineDeck` class, and
+microphones use the `EngineMicrophone` class. All of these are
+children of `EngineChannel`. To add a sampler or deck or microphone
 to `EngineMixer` you call the `addChannel` method on `EngineMixer`.
 
 [src/engine/enginemixer.cpp
-EngineMixer::addChannel](https://github.com/mixxxdj/mixxx/blob/main/src/engine/enginemixer.cpp#L445)
+EngineMixer::addChannel](https://github.com/mixxxdj/mixxx/blob/main/src/engine/enginemixer.cpp#L847)
 
 As you will find in `mixer/microphone.cpp`:
 
@@ -182,8 +182,8 @@ After `process` is done,
 `EngineChannel` is the interface that all audio channels must implement
 to integrate with `EngineMixer`.
 
-  - [src/engine/enginechannel.h](https://github.com/mixxxdj/mixxx/blob/main/src/engine/enginechannel.h)
-  - [src/engine/enginechannel.cpp](https://github.com/mixxxdj/mixxx/blob/main/src/engine/enginechannel.cpp)
+  - [src/engine/channels/enginechannel.h](https://github.com/mixxxdj/mixxx/blob/main/src/engine/channels/enginechannel.h)
+  - [src/engine/channels/enginechannel.cpp](https://github.com/mixxxdj/mixxx/blob/main/src/engine/channels/enginechannel.cpp)
 
 The following methods are used by `EngineMixer` to determine how to mix
 the `EngineChannel`:
@@ -218,13 +218,13 @@ the `EngineChannel`:
 Decks and samplers are fundamentally the same thing to the mixing
 engine. They are both represented by the `EngineDeck` class, which is a
 sub-class of `EngineChannel`. If you take a look at
-the `EngineDeck`
-implementation in `src/engine/enginedeck.cpp` you'll see that it is
+the `EngineDeck` implementation in `src/engine/channels/enginedeck.cpp`
+you'll see that it is
 pretty straightforward and composed of a small list of `EngineObject`s
 which process the audio for each deck and sampler.
 
-  - [src/engine/enginedeck.h](https://github.com/mixxxdj/mixxx/blob/main/src/engine/enginedeck.h)
-  - [src/engine/enginedeck.cpp](https://github.com/mixxxdj/mixxx/blob/main/src/engine/enginedeck.cpp)
+  - [src/engine/channels/enginedeck.h](https://github.com/mixxxdj/mixxx/blob/main/src/engine/channels/enginedeck.h)
+  - [src/engine/channels/enginedeck.cpp](https://github.com/mixxxdj/mixxx/blob/main/src/engine/channels/enginedeck.cpp)
 
 The processing steps performed in-order when `EngineDeck::process` is
 called are:
