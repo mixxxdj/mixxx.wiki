@@ -47,34 +47,45 @@ of audio every 1 millisecond or 1000 times per second.
 
 # EngineObject
 
-Almost all mixing components in the engine follow the EngineObject
+Almost all mixing components in the engine follow the `EngineObject`
 interface. This interface is very simple:
 
 ``` c++
-typedef float CSAMPLE;
 class EngineObject : public QObject {
     Q_OBJECT
   public:
     EngineObject();
-    virtual ~EngineObject();
-    virtual void process(const CSAMPLE *pIn, const CSAMPLE *pOut, const int iLen) = 0;
+    ~EngineObject() override;
+    virtual void process(CSAMPLE* pInOut,
+            const std::size_t bufferSize) = 0;
+
+    // Sub-classes re-implement and populate GroupFeatureState with the features
+    // they extract.
+    virtual void collectFeatures(GroupFeatureState* pGroupFeatures) const;
 };
 ```
 
-As you can see, this interface contains only one interesting method,
-`process`. `process` takes a buffer of `CSAMPLE` values as input and a
-buffer of `CSAMPLE` values to output, and a number of samples `iLen`.
-The `EngineObject` processes the input audio in `pIn`, doing whatever
-work it is that it is designed to, and writes the resulting output to
-`pOut`.
+The `process` method performs all work in-place: it receives a
+single `CSAMPLE` buffer `pInOut` and a `bufferSize` in samples (not
+frames). The `EngineObject` reads from and writes back to the same
+buffer.
 
-Almost all components of the mixing engine implement this interface. The
+For components that truly need a separate read-only input alongside a
+writable output, the engine also provides `EngineObjectConstIn`:
+
+``` c++
+class EngineObjectConstIn : public QObject {
+    Q_OBJECT
+  public:
+    virtual void process(const CSAMPLE* pIn, CSAMPLE* pOut,
+            const std::size_t bufferSize) = 0;
+};
+```
+
+Almost all components of the mixing engine implement `EngineObject`. The
 benefit is that the mixing engine is modular and you can mix and match
 different mixing components together to get the desired chain of audio
 processing hooked up.
-
-NOTE: By convention if `pIn` and `pOut` are equal, it is required that
-the `EngineObject` should do its work in-place.
 
 # EngineMixer
 
@@ -109,12 +120,16 @@ to `EngineMixer` you call the `addChannel` method on `EngineMixer`.
 [src/engine/enginemixer.cpp
 EngineMixer::addChannel](https://github.com/mixxxdj/mixxx/blob/main/src/engine/enginemixer.cpp#L445)
 
-As you will find in `mixxx.cpp`:
+As you will find in `mixer/microphone.cpp`:
 
 ``` C++
-EngineMicrophone* pMicrophone = new EngineMicrophone("[Microphone]");
-m_pEngine->addChannel(pMicrophone);
+ChannelHandleAndGroup channelGroup = pEngine->registerChannelGroup(group);
+auto pMicrophone = std::make_unique<EngineMicrophone>(channelGroup, pEffectsManager);
+pEngine->addChannel(std::move(pMicrophone));
 ```
+
+Note that `addChannel` takes ownership of the channel via
+`std::unique_ptr<EngineChannel>`.
 
 This registers an `EngineMicrophone` class with the `EngineMixer`. When
 mixing the main and headphone outputs, `EngineMixer` will query the
@@ -134,29 +149,33 @@ and adds their sample data to the headphone and main outputs,
 depending on the results of `EngineChannel::isPflEnabled()` and
 `EngineChannel::isMainMixEnabled()`.
 
-After mixing the headphone and main outputs, a series of
-`EngineObject`s are run on them to perform some post-processing:
+After mixing the crossfader orientation buses into the main mix, a
+series of post-processing steps are applied:
 
-  - `EngineClipping` -- Clips the main audio to within \[-32767,
-    32768\] and provides a clipping indicator control.
+  - Main channel effects (`EngineEffectsManager`) are applied to the
+    main mix.
+  - Talkover ducking gain is applied to the main mix based on
+    microphone activity.
+  - The headphone output is processed: PFL channels are mixed with
+    optional main mix contribution (controlled by `[Main],headMix`),
+    and post-fader effects are applied.
+  - The booth output is derived from the main mix with its own gain
+    (`[Main],booth_gain`).
+  - Talkover (microphone) channels are mixed into the main output
+    (mode-dependent).
+  - The main gain (`[Main],gain`) is applied to the main mix.
+  - The sidechain mix (used for recording and broadcasting) is
+    submitted to `EngineSideChain`.
   - Balance is applied to the main output based on the
     `[Main],balance` control.
   - `EngineVuMeter` -- Measures the spectral audio energy of the signal
     and updates VU meter controls.
-  - The main output is submitted to the `EngineSidechain`
-  - The main output is added to the headphone output with a gain
-    proportional to the `[Main],headMix` control.
-  - The `[Main],headVolume` headphone volume gain is applied to the
-    headphone output
-  - `EngineClipping` is applied to the headphone output, clipping the
-    audio to within \[-32767, 32768\] and provides a clipping indicator
-    control.
+  - `EngineDelay` is applied to the main, headphone, and booth outputs
+    independently.
 
-Modulo a couple minor details, this is all there is to
-`EngineMixer::process`. After `process` is done, `SoundManager` gets
-the main, headphone, and possibly individual channel buffers via the
-`EngineMixer::buffer`, `EngineMixer::getDeckBuffer`, and
-`EngineMixer::getChannelBuffer` methods.
+After `process` is done,
+`SoundManager` retrieves output buffers via
+`EngineMixer::buffer(const AudioOutput& output)`.
 
 # EngineChannel
 
@@ -170,18 +189,20 @@ The following methods are used by `EngineMixer` to determine how to mix
 the `EngineChannel`:
 
   - `isActive()` -- if this method returns true then the `EngineChannel`
-    is asked to produce audio via its `process` method.
-  - `isPflEnabled()` -- if this method returns true then the result of the
-    `process` call will be mixed into the engine PFL (pre-fader listen,
-    headphone) output.
-  - `EngineChannel`'s default implementation of `isPFL()` looks at the
-    value of an `pfl` control to determine whether the channel should be
-    heard in the headphone output. This allows other parts of Mixxx to
-    control whether a channel is heard in the headphones or not.
-  - `isMainEnabled()` -- if this method returns true then the result of the
-    `process` call will be mixed into the engine main output.
-  - `EngineChannel`'s default implementation of `isMain()` always
-    returns true.
+    is asked to produce audio via its `process` method. Concrete
+    subclasses update this state by implementing `updateActiveState()`.
+  - `isPflEnabled()` -- if this method returns true then the result of
+    the `process` call will be mixed into the engine PFL (pre-fader
+    listen, headphone) output.
+  - `EngineChannel`'s default implementation of `isPflEnabled()` looks
+    at the value of a `pfl` control to determine whether the channel
+    should be heard in the headphone output. This allows other parts of
+    Mixxx to control whether a channel is heard in the headphones or
+    not.
+  - `isMainMixEnabled()` -- if this method returns true then the result
+    of the `process` call will be mixed into the engine main output.
+  - `EngineChannel`'s default implementation of `isMainMixEnabled()`
+    defaults to true.
   - `getOrientation()` -- the return of this method determines what
     orientation this `EngineChannel` has. Orientations can be the
     left-side of the crossfader, the center (not affected by the
@@ -196,7 +217,8 @@ the `EngineChannel`:
 
 Decks and samplers are fundamentally the same thing to the mixing
 engine. They are both represented by the `EngineDeck` class, which is a
-sub-class of `EngineChannel`. If you take a look at the `EngineDeck`
+sub-class of `EngineChannel`. If you take a look at
+the `EngineDeck`
 implementation in `src/engine/enginedeck.cpp` you'll see that it is
 pretty straightforward and composed of a small list of `EngineObject`s
 which process the audio for each deck and sampler.
@@ -204,33 +226,36 @@ which process the audio for each deck and sampler.
   - [src/engine/enginedeck.h](https://github.com/mixxxdj/mixxx/blob/main/src/engine/enginedeck.h)
   - [src/engine/enginedeck.cpp](https://github.com/mixxxdj/mixxx/blob/main/src/engine/enginedeck.cpp)
 
-The list of `EngineObject`s that are run in-order when
-`EngineDeck::process` is called are:
+The processing steps performed in-order when `EngineDeck::process` is
+called are:
 
   - `EngineBuffer` -- (See also [Introduction to Mixxx's Deck/Sampler
     Processing](developer_guide_engine_player)) Contains almost all
     player logic -- decodes, re-samples audio, processes loops, hotcues,
-    and syncing.
-  - `EngineVinylSoundEmu` -- Emulates the response of a vinyl record to
-    changes in speed by applying a gain proportional to the speed of the
-    player.
-  - `EnginePregain` -- Applies gain and replaygain to the audio.
-  - `EngineFilterBlock` -- Applies EQ filters (low, mid, high) to the
-    audio.
-  - `EngineFlanger` -- Applies the flanger effect, if enabled. (This
-    will be removed in the future in favor of a generic effects
-    framework)
-  - `EngineClipping` -- Clips the audio to within \[-32767, 32768\] and
-    provides a clipping indicator control.
+    and syncing. For stem tracks (when compiled with `__STEM__`), the
+    multi-channel stem buffer is processed and mixed down to stereo
+    here.
+  - `EnginePregain` -- Applies gain and replaygain to the audio, also
+    tracks playback speed/scratching state.
+  - Pre-fader effects -- `EngineEffectsManager::processPreFaderInPlace`
+    applies the deck's pre-fader effects chain (EQ, flanger, and any
+    other user-configured effects). This replaces the old
+    `EngineFilterBlock` and `EngineFlanger` classes, which have been
+    removed.
   - `EngineVuMeter` -- Measures the spectral audio energy of the signal
-    and updates VU meter controls.
+    and updates VU meter controls (embedded in `EngineChannel` as
+    `m_vuMeter`).
+
+Note: `EngineVinylSoundEmu`, `EngineFilterBlock`, `EngineFlanger`, and
+`EngineClipping` have all been removed from the deck pipeline.
 
 The resulting buffer of audio is mixed into the main and headphone
 outputs by `EngineMixer`.
 
-  - The `isActive` method is implemented by `EngineDeck` and is purely
-    dependent on whether a track is loaded in the deck.
+  - The `updateActiveState` method is implemented by `EngineDeck` and
+    determines whether the deck is active (e.g. a track is loaded and
+    playing). The base class `isActive()` returns the cached result.
   - The `isPflEnabled` method is implemented by `EngineChannel`.
-  - The `isMainMixEnabled` method is implemented by `EngineChannel` and is
-    always true.
+  - The `isMainMixEnabled` method is implemented by `EngineChannel` and
+    defaults to true.
   - The `getOrientation` method is implemented by `EngineChannel`.
