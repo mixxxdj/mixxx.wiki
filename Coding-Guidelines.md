@@ -51,6 +51,8 @@ recommended to install the [pre-commit](https://pre-commit.com/)
 framework. It will run a few scripts, including clang-format, 
 on every commit and pugh, to ensure the code guidelines are met.
 
+Detailed instructions are in [Using Git -> Set up automatic code checking](/mixxxdj/mixxx/wiki/Using-Git#set-up-automatic-code-checking).
+
 The required config file, including installation instructions, is in the
 Mixxx repository at
 [.pre-commit-config.yaml](https://github.com/mixxxdj/mixxx/blob/master/.pre-commit-config.yaml).
