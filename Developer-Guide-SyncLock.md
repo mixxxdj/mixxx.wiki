@@ -1,5 +1,13 @@
 # Developer Guide: Sync Lock
 
+###  WARNING 
+This guide is currently AI-generated and under manual review. 
+Until this review is complete all information should be carefully confirmed
+by comparing statements to the codebase and comments within the code itself. 
+
+We welcome review comments, corrections, and further documentation contributions 
+on Zulip!
+
 Mixxx's Sync Lock system keeps multiple decks playing in time by
 synchronising their BPM and beat phase. This page describes the
 `Syncable` / `SyncableListener` interfaces, the `EngineSync` orchestrator,
