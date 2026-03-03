@@ -138,8 +138,15 @@ For Eclipse 2024-09
     - False positive Semantic errors for connect() calls and others 
     - https://bugs.eclipse.org/bugs/show_bug.cgi?id=570130
 
+  **Hint:** If you use cmake4eclipse in conjunction with CMake >= 3.25 you may exerience
+  a lot of errors like this ``Unhandled event loop exception java.lang.StackOverflowError``.
+  This is a Java stack overflow caused by a new syntax and maybe also extremly long lines in
+  *compile_commands.json*. It can be fixed by increasing the Java stack size via the ``-Xss``
+  setting in your *eclipse.ini*: ``-Xss8m``, or even ``-Xss16m`` or higher if you still
+  experience some errors or unresolved includes.
+
   **Hint:** (noticed with Eclipse 2023-06-R and cmake4eclipse 4.0.1)
-  If you build from the command line and use compile_commands.json for include resolution
+  If you build from the command line and use *compile_commands.json* for include resolution
   make sure to use the same build system. The Eclipse 'Default build system' default is Ninja
   while cmake may use Unix Makefiles. Using the 'CMake Compilation DB' provider in Eclipse
   differing systems will results in the warning "mixxx/build/dir/compile_commands.json' does not exist!",
