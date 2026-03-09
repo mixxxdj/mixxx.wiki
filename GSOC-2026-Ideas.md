@@ -85,7 +85,6 @@ In this project we want to solve this issue by creating sub-clusters clustering 
   * Add a new sub-clusteringsystem based on the complete Chromaprint-fingerprint in the MusicBrainsDB
   * Expand the current MusicBrainsLookup in Mixxx to retrieve and save the advanced Metadata.
   * Interchange advanced DJ-metadata through the MBDB (BPM, Musical Key...)
-* **Expected Outcome:** A new visual representation of changing keys and BPMs. 
 * **Skills:** Experience C++ and Database Postgres Sqlite 
 * **Possible Mentor:** Evelynne, Daniel 
 * **Difficulty:** Medium
