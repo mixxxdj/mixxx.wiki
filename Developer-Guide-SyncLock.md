@@ -1,11 +1,11 @@
 # Developer Guide: Sync Lock
 
-###  WARNING 
-This guide is currently AI-generated and under manual review. 
+###  WARNING
+This guide is currently AI-generated and under manual review.
 Until this review is complete all information should be carefully confirmed
-by comparing statements to the codebase and comments within the code itself. 
+by comparing statements to the codebase and comments within the code itself.
 
-We welcome review comments, corrections, and further documentation contributions 
+We welcome review comments, corrections, and further documentation contributions
 on Zulip!
 
 Mixxx's Sync Lock system keeps multiple decks playing in time by
@@ -52,7 +52,7 @@ variants; `isFollower(mode)` returns true for `Follower`; `toSynchronized(mode)`
 
 # Syncable — the interface each participant implements
 
-- [src/engine/sync/syncable.h](https://github.com/mixxxdj/mixxx/blob/main/src/engine/sync/syncable.h)
+- [src/engine/sync/syncable.h](https://github.com/mixxxdj/mixxx/blob/main/src/engine/sync/syncable.h) Readers are encouraged to read all comments in `syncable.h` for further use limitations and instructions.
 
 ```cpp
 class Syncable {
@@ -86,11 +86,13 @@ class Syncable {
 
 ## Beat Distance
 
-Beat distance is a fractional value in `[0.0, 1.0)` that indicates how
+Beat distance is a fractional value, typically in `[0.0, 1.0)`. It indicates how
 far through the current beat the playhead is. `0.0` means exactly on a
 beat; `0.5` means halfway between two beats. Followers use the leader's
 beat distance to compute a phase correction applied to their rate slider
 so they snap their beat grid into alignment.
+
+While the beat distance is typically in `[0.0, 1.0)` for Sync, it can also be any value when it is produced as a beatJump distance. In that case, the integer value is how large the jump is in beats.
 
 # SyncableListener — EngineSync's inbound interface
 
@@ -137,10 +139,15 @@ changes. Selection priority:
 
 `activateLeader(pSyncable, leaderType)` sets the chosen syncable to
 the appropriate leader mode and calls `activateFollower()` on all
-other synchronized syncables, pushing the new leader BPM and beat
-distance to them.
+other synchronized syncables.
 
 ## BPM propagation
+
+Syncables notify EngineSync when they change their BPM. One way this 
+happens is via `SyncControl`. SyncControl slots and various functions 
+in the SyncControl class include `m_pEngineSync->notifyXYZ` calls. 
+`SyncControl::slotRateChanged` is the main slot for events from the 
+DJ adjusting the rate, which calls `m_pEngineSync->notifyRateChanged()`.
 
 When a leader's BPM changes (`notifyBaseBpmChanged` or
 `notifyRateChanged`), `EngineSync` calls
@@ -191,8 +198,7 @@ applies a phase correction on the next callback via `requestSync()`.
 `EngineSync::onCallbackStart()` is called at the beginning of each
 `EngineMixer::process()` pass to snapshot the current state of all
 syncables. `onCallbackEnd()` is called after all channels have been
-processed to flush the beat-distance updates computed during the
-callback back to the internal clock's ControlObjects.
+processed.
 
 # SyncControl
 
@@ -211,19 +217,24 @@ When `EngineSync` calls `updateLeaderBpm(bpm)` on a follower deck's
 required_rate = (leader_bpm / deck_base_bpm) * halve_double_factor
 ```
 
-and sets the rate slider via `RateControl`. This takes effect on the
-next callback without any additional user input.
+1. Sets the rate slider via the `ControlProxy` `rate_ratio` 
+1. Which emits a valueChanged signal (hidden), which triggers it's 
+signal/slot connection to `SyncControl::slotRateChanged`
+1. `SyncControl` calls `m_pEngineSync->notifyRateChanged()`
+1. Which calls `EngineSync::updateLeaderBpm()`
+1. `EngineSync` calls `Syncable::updateLeaderBpm()` on all other Syncables
 
 ## Phase correction (updateTargetBeatDistance)
 
-`updateTargetBeatDistance()` is called once per callback. It stores the
+`updateTargetBeatDistance()` is called from 
+`SyncControl::updateLeaderBeatDistance()` and stores the
 target beat distance (the leader's current beat distance) in
 `m_dSyncTargetBeatDistance` on `BpmControl`.
 
 The actual rate correction is then computed inside
 `BpmControl::calcSyncAdjustment()`
 ([src/engine/controls/bpmcontrol.cpp](https://github.com/mixxxdj/mixxx/blob/main/src/engine/controls/bpmcontrol.cpp)),
-which is called from `BpmControl::getRate()` on every callback.
+which is called from `BpmControl::getRate()`.
 `calcSyncAdjustment` computes the phase error as:
 
 ```cpp
@@ -252,8 +263,7 @@ if (!m_quantize.toBool() || !m_pBeats || m_reverseButton.toBool()) {
 ```
 
 After a seek, `updateTargetBeatDistance(FramePos)` is called with the
-new position to recalculate the target immediately rather than waiting
-for the normal per-callback update.
+new position to recalculate the target.
 
 ## Local BPM
 
@@ -272,10 +282,17 @@ reference when no real deck is playing. It implements both `Syncable`
 and `Clock`.
 
 Key properties:
+- At the start of every audio callback it updates it's bpm; 
+`InternalClock::onCallbackStart()` calls 
+`m_pEngineSync->notifyInstantaneousBpmChanged()`, which calls 
+`updateLeaderInstantaneousBpm()` for InternalClock only.
+- At the end of every audio callback it updates it's beat position; 
+`InternalClock::onCallbackEnd` calls 
+`m_pEngineSync->notifyBeatDistanceChanged()` which calls
+`updateLeaderBeatDistance()` for InternalClock only.
 - `isPlaying()` always returns `false` — it is never selected as leader
   while a real deck is available.
-- Its BPM is exposed via a `[InternalClock],bpm` ControlObject that
-  the user can adjust manually.
+- Its BPM is exposed via a `[InternalClock],bpm` ControlObject
 - Its beat distance advances automatically each callback based on the
   current BPM and buffer size, via `onCallbackStart()` /
   `onCallbackEnd()`.
@@ -286,7 +303,12 @@ When all decks stop, `EngineSync` may activate `InternalClock` as the
 soft leader so that the next deck to start and enable sync will snap to
 the clock's beat grid rather than starting from an arbitrary phase.
 
-# Development Opportunities
+# Development In Progress
+
+Get involved in testing and finalizing implementation of the following 
+ongoing development projects related to Sync in Mixxx. You can find out 
+more and find opportunities to contribute on Zulip, Github, or get 
+involved by testing and submitting bugs for active PRs on Github.
 
 ## Exposing InternalClock in the main UI
 
@@ -296,12 +318,13 @@ natural improvement would be a dedicated BPM spinbox or tap-tempo button
 in the main toolbar or master section that writes directly to that CO.
 This would give DJs a reliable way to set a reference tempo before
 loading any tracks, and would make the internal clock visible and
-discoverable rather than an implicit fallback.
+discoverable rather than an implicit fallback. See the latest 2.7 
+pre-Alpha builds for completed tap tempo implementation.
 
 Related work would be surfacing the internal clock's beat distance as a
 visual beat indicator — similar to the beat LEDs on hardware controllers
 — so the DJ can see the clock "ticking" and verify it is at the right
-tempo before enabling sync on a deck.
+tempo before enabling sync on a deck. This is what Midi For Lights does.
 
 The existing `[InternalClock],bpm` CO already persists across sessions
 via `mixxx.cfg`, so value persistence is already handled; only the
@@ -323,16 +346,19 @@ background MIDI thread, the update would need to go through an atomic
 or lock-free hand-off before `InternalClock::onCallbackStart()` consumes
 it (the same pattern already used by `EffectsMessenger`).
 
-An **output** path would have `InternalClock::onCallbackEnd()` (or a
-dedicated `EngineWorker`) emit 24 MIDI clock pulses per beat, derived
-from the current BPM and the number of frames advanced each callback.
-This would let Mixxx act as a MIDI clock master for hardware synths,
-drum machines, and sequencers.
+An **output** path would emit 24 MIDI clock pulses per beat, derived
+from the current BPM. This would let Mixxx act as a MIDI clock master 
+for hardware synths, drum machines, and sequencers. See 
+[Issue 14395](https://github.com/mixxxdj/mixxx/issues/14395) for
+work in progress.
 
 ### MIDI Timecode (MTC)
 
 MIDI Timecode encodes absolute position (hours/minutes/seconds/frames)
-as a quarter-frame message stream. Accepting MTC as input would allow
+as a quarter-frame message stream. MTC is implemented in the Midi For 
+Lights script as an output. 
+
+Accepting MTC as input would allow
 Mixxx to lock to a DAW or video system timeline rather than just a
 free-running BPM grid. This is a more complex integration because it
 involves translating absolute timecode into a beat position, which
@@ -347,7 +373,8 @@ continuously update `InternalClock`'s BPM and beat distance, and
 `InternalClock` would push changes back to Link when the DJ taps tempo
 or adjusts BPM manually. The Link SDK is open source and permissively
 licensed; a Link-backed `InternalClock` would enable tight integration
-with Ableton Live and other Link-aware software.
+with Ableton Live and other Link-aware software. See 
+[PR 10999](https://github.com/mixxxdj/mixxx/pull/10999) for work in progress.
 
 ### OSC
 
@@ -355,4 +382,5 @@ OSC (Open Sound Control) is commonly used in live performance and
 installation contexts. An OSC input path could accept `/clock/bpm` and
 `/clock/beat` messages to drive `InternalClock`, while an OSC output
 path could broadcast the current BPM and beat distance for use by
-lighting controllers, VJ software, or other networked systems.
+lighting controllers, VJ software, or other networked systems. See 
+Github for work in progress.
