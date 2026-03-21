@@ -12,7 +12,7 @@ Translating helps to reach a wider audience, provides a better user experience, 
   * You should be familiar with human language constructs: nouns, verbs, articles, etc., different types of each, and be able to identify variations of their contexts in English.
   * Experience in Djìng and using audio software in general -- you'll benefit from it because you already know the typical concepts and terms.
 
-To keep your translations consistent with those of other translators, our [glossary](https://www.transifex.com/projects/p/mixxxdj/glossary/l/en/) helps you to get familiar with the core features of Mixxx. It contains a collection of terms with definitions, uses, and associated notes.
+To keep your translations consistent with those of other translators, our Glossary at [Transifex](https://app.transifex.com/mixxx-dj-software) helps you to get familiar with the core features of Mixxx. It contains a collection of terms with definitions, uses, and associated notes.
 
 ### About Locales
 Locales customize programs to languages and regional dialects. Often locales correspond to countries, as is the case with Portuguese (Portugal) and Portuguese (Brazil). The default locale of Mixxx is English (United States) (en_US).
@@ -34,12 +34,11 @@ Learn how you can help translate content that’s on Transifex, our translations
   * Joining a translation team
   * Finding and translating content
 
-https://docs.transifex.com/getting-started/translators
+https://help.transifex.com
 
 ### Ok, I have my Transifex account and I am ready to get busy. How to translate then?
 
-  * [Log in](https://www.transifex.com/signin/?next=/home/)
-  * Go to the [Mixxx Translation Project Dashboard](https://www.transifex.com/mixxx-dj-software/public/)
+  * [Log in](https://app.transifex.com/mixxx-dj-software)
   * Select from a available a projects (application, manual, website etc.)
   * Hover over a language and requesting to join the project's team.
   * Click **Join Team**, select a language and accept the CLA, finish by clicking **Join**
@@ -50,15 +49,13 @@ https://docs.transifex.com/getting-started/translators
   * Click the **Save** button to save your translated string.
   * Congrats, you just translated your first string in Mixxx. Easy.
 
-As a translator, you will be spending most of your time in the translation editor. It's the place where you can see all the text (strings) that need to be translated, submit translations, and collaborate with others. Take a look at Transifex' [Introduction to the Web Editor](https://docs.transifex.com/translation/translating-with-the-web-editor) to get acquainted with the basics.
+As a translator, you will be spending most of your time in the translation editor. It's the place where you can see all the text (strings) that need to be translated, submit translations, and collaborate with others. 
 
-Should you run into any questions about using Transifex, check out their [support portal](https://docs.transifex.com/).
+Should you run into any questions about using Transifex, check out their [help portal](https://help.transifex.com).
 
 ### How can i be notified for languages I translate?
 
 You can get notified whenever the translation of a resource is modified. When watching Mixxx or one of its languages, you will receive email notifications, whenever the translation sources are updated and there is translation work to be done.
-
-You can find the links to watch Mixxx or a specific language at the bottom of the [main project](https://www.transifex.com/projects/p/mixxxdj/) and language page respectively. You can also subscribe to the [Mixxx translation RSS-feed](https://www.transifex.com/projects/p/mixxxdj/feed/)
 
 ## Resources
 
@@ -68,13 +65,6 @@ A glossary makes the translation process much easier for translators as terms ha
 
   * [Mixxx glossary](https://www.transifex.com/projects/p/mixxxdj/glossary/l/en/)  - The Mixxx glossary in english, translatable to your own language.
   * [Microsoft Language Portal](https://www.microsoft.com/en-us/language) - Search Microsoft’s terminology and glossaries in 70 languages.
-
-### Translation memory (TM)
-
-TM systems promote quality and consistency. They provide automatic suggestions based on similarities between source strings, allowing translators to leverage previous translations. Translators can use TM suggestions or adjust them to create new, more contextually appropriate translations.
-
-  * [Mixxx TM](https://app.transifex.com/mixxx-dj-software/mixxxdj) - The available TM entries are under the ‘suggestions’ tab of each translatable string of your language.
-  * [MyMemory](http://mymemory.translated.net/) - The world largest collaborative translation archive.
 
 ### Online Translation and Dictionaries
 
