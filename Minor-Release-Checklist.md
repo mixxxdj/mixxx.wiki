@@ -17,8 +17,8 @@ current release is added automatically.
     3. Windows
 7. Add a git tag with a GPG signature. (Should be signed by a Core Team member). 
     1. ```git fetch upstream```
-    1  ```git checkout X.Y``` 
-    1  ```git reset upstream/X.Y --hard``` 
+    1. ```git checkout X.Y``` 
+    1. ```git reset upstream/X.Y --hard``` 
     1. Verify you are on the release branch, don't do this with any GUI tool or on GitHub!
     1. Update CHANGELOG.md and set the release date.   
     1. ```export VERSION=X.Y.Z```
