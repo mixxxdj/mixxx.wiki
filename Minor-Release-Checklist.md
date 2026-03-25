@@ -22,7 +22,7 @@ current release is added automatically.
     1. Verify you are on the release branch, don't do this with any GUI tool or on GitHub!
     1. Update CHANGELOG.md and set the release date.   
     1. ```export VERSION=X.Y.Z```
-    1. ```SKIP=no-commit-to-branch git commit -a -m "Release $VERSION"``` 
+    1. ```SKIP=no-commit-to-branch git commit -a -m "Release $VERSION"``` (twice to update metainfo)
     1. ```git tag -s $VERSION -m "Mixxx $VERSION"```  (double check identity / email you are using to tag!)
     2. ```git push --atomic upstream <branch name> $VERSION```
 8. Wait and Verify release binaries are available
