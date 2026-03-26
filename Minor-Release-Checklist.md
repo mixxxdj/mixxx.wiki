@@ -20,6 +20,7 @@ current release is added automatically.
     1. ```git checkout X.Y``` 
     1. ```git reset upstream/X.Y --hard``` 
     1. Verify you are on the release branch, don't do this with any GUI tool or on GitHub!
+    1. **Once pushed, a tag is forever. Never delete a tag from a remote.**
     1. Update CHANGELOG.md and set the release date.   
     1. ```export VERSION=X.Y.Z```
     1. ```SKIP=no-commit-to-branch git commit -a -m "Release $VERSION"``` (twice to update metainfo)
