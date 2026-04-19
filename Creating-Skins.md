@@ -199,6 +199,8 @@ If you want to tweak an existing skin the procedure is the same, except that you
 
 **Note**: Don't change existing skins in the resource directory, otherwise your changes will be overwritten next time you update Mixxx. Copy the skin directory to your [user settings directory](https://manual.mixxx.org/latest/chapters/appendix/settings_directory.html) instead.
 
+Since Mixxx 2.4 skin templates are referenced via the `skins` alias in order to simplify usage of shared templates. This means that if you want to modify a certain template, you need to adjust the template path as well. This is explained in detail in this forum post [Changes to a custom skin are not visible](https://mixxx.discourse.group/t/changes-to-a-custom-skin-are-not-visible/33367/2)
+
 # Skin licensing & copyright
 
 The principles on licensing found on the [Creative Common
