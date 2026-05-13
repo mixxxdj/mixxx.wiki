@@ -369,16 +369,7 @@ for your new music.
 
 ## My music was not detected by the library scanner
 
-Mixxx supports the following audio file formats:
-
-  - FLAC
-  - OGG/Vorbis (as OGG files, **not** OGA)
-  - Opus
-  - MP3
-  - WAV
-  - AIFF
-  - AAC/M4A/MP4 (with plugin)
-  - WavPack (WV) (with plugin)
+All audio file formats your Mixxx installation supports are listed in Preferences -> Library -> Audio File Formats. Please note that this may vary depending on your operating system and Mixxx version
 
 If your music isn't currently in one of these formats (or you don't have
 a suitable plugin installed) it won't show up in the Mixxx library.
