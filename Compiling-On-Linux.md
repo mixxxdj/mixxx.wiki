@@ -53,17 +53,28 @@ sudo pacman -S --needed git gcc cmake
 Alternatively, you can substitute gcc with clang.
 
 Then install the dependencies:
-``` sh
-sudo pacman -S --needed base-devel protobuf vamp-plugin-sdk \
+```sh
+sudo pacman -S --needed protobuf vamp-plugin-sdk \
     chromaprint libid3tag rubberband soundtouch \
     lame libogg libmad libvorbis libmp4v2 faad2 opusfile wavpack \
     libshout libsndfile portmidi portaudio \
-    sqlite upower lilv libebur128 \
+    sqlite upower lilv libebur128 libopenmpt \
     qt6-declarative qtkeychain-qt6 qt6-svg qt6-shadertools \
     qt6-5compat qt6-multimedia microsoft-gsl
+```
 
+`taglib1` and `libopenmpt-modplug` are only available via the AUR. Use your favorite [AUR helper](https://wiki.archlinux.org/title/AUR_helpers) to install them or manually build via:
+
+```sh
 git clone https://aur.archlinux.org/taglib1.git \
     && cd taglib1 \
+    && makepkg -si
+
+```
+
+```sh
+git clone https://aur.archlinux.org/libopenmpt-modplug.git \
+    && cd libopenmpt-modplug \
     && makepkg -si
 ```
 
