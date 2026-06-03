@@ -137,6 +137,9 @@ lower case then singular upper case).
 
 ### Component Setup
 
+**Note:** Since Mixxx version 2.5.0 input handlers can be registered in javascript,
+i.e. the xml mapping described in the following paragraph is not required anymore.
+
 The input function of each Component needs to be mapped to the incoming MIDI
 signals in the XML file. For example:
 
