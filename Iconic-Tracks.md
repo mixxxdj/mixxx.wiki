@@ -47,7 +47,7 @@ version of this track is clipping after decoding due to the additional
 noise added by the compression algorithm. The calculated replay gain is
 -12 dB where a typical values are around -6 dB.
 
-## Kashmir - Led Zeppelin
+## Led Zeppelin - Kashmir
 
 https://www.youtube.com/watch?v=sfR_HWMzgyc
 
