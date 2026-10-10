@@ -27,7 +27,7 @@ For more details read our [Google Summer of Code Advice](gsocadvice) and get in 
 
 Mixxx intends to apply for GSoC 2027.  
 
-A preliminary list of suggested projects can be found here: **[GSoC 2027 Ideas](GSOC-2027Ideas)** 
+A preliminary list of suggested projects can be found here: **[GSoC 2027 Ideas](GSOC-2027-Ideas)** 
 For more inspiration you may crawl our [GitHub Issues](https://github.com/mixxxdj/mixxx/issues)
 
 The main criterion for selecting candidates, is their contribution before the official application is submitted. If you want to be selected, don't hesitate to start coding and let your skills speak for themselves!"
