@@ -221,7 +221,11 @@ plugged in your controller after starting Mixxx, restart Mixxx and go
 back to the Preferences window.
 
 If you are sure your controller is connected but it still does not show
-up in Mixxx, read the appropriate section below. If you do not know
+up in Mixxx, try all USB ports on your computer. Some (older) controllers
+do not work with USB3 and there are computers where USB3 ports are not
+recognizable as such because the jack is not blue.
+
+If it still does not show up, read the appropriate section below. If you do not know
 whether your controller is a MIDI controller or HID controller, search
 for it on the [DJ Hardware Guide](hardware%20compatibility). If it is
 not listed there, it is most likely a MIDI device.
