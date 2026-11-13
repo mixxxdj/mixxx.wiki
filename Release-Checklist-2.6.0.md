@@ -13,10 +13,11 @@ release candidates).
         [Internationalization](Internationalization)
 5. [ ] Take release screenshots for press page and blog post.
     1.  [ ] Deere, LateNight, Shade, Tango
-    2.  [ ] Load up samplers, preview deck, etc. 
-    3.  [ ] Make all the screenshots roughly uniform (same view, same tracks
+    2.  [ ] Load up samplers, preview deck, etc.
+    3.  [ ] Show Stem controls in waveforms
+    4.  [ ] Make all the screenshots roughly uniform (same view, same tracks
         loaded, etc.)
-    4.  [ ] Take screenshots of the Mixxx window itself, **not** with your
+    5.  [ ] Take screenshots of the Mixxx window itself, **not** with your
         cluttered desktop in the background.
         1.  [ ] macOS can produce particularly pretty drop-shadow
             screenshots with `Shift-Command-4` followed by the spacebar,
