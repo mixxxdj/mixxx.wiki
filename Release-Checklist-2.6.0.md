@@ -17,15 +17,7 @@ release candidates).
 1. [ ] Close the 2.6.0 Milestone 
 1. [ ] [Take release screenshots](Taking-Release-Screenshots) for press page and blog post.
     1.  [ ] Deere, LateNight, Shade, Tango
-    2.  [ ] Load up samplers, preview deck, etc.
-    3.  [ ] Show Stem controls in waveforms
-    4.  [ ] Make all the screenshots roughly uniform (same view, same tracks
-        loaded, etc.)
-    5.  [ ] Take screenshots of the Mixxx window itself, **not** with your
-        cluttered desktop in the background.
-        1.  [ ] macOS can produce particularly pretty drop-shadow
-            screenshots with `Shift-Command-4` followed by the spacebar,
-            then click the window to screenshot.
+    1.  [ ] Optional: examples from multiple operating systems.
 1. [ ] Verify 
     1. [ ] the latest version of https://github.com/mixxxdj/manual/tree/2.6 is published to <https://mixxx.org/manual/2.6/>
     2. [ ] copyright year and version number in LICENSE
