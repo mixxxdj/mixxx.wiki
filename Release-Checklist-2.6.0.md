@@ -6,16 +6,16 @@ release candidates).
 1. [x] Take care of the known regressions
    https://github.com/mixxxdj/mixxx/labels/regression
    Fix and merge them, or document them in the CHANGELOG? Release Notes.  
-2. [x] Update translations
+1. [x] Update translations
     1.   [x] Push and pull translations for Mixxx as described here:
         [Internationalization](Internationalization)
-3. [x] Update files from Git log 
+1. [x] Update files from Git log 
     1. credits in `src/dialog/dlgabout.cpp`
     2. CHANGELOG.md
-4. [ ] Release 2.5.x 
-6. [x] Prepare a a release announcement news blog post: https://github.com/mixxxdj/website/pull/487
-5. [ ] Close the 2.6.0 Milestone 
-6. [ ] Take release screenshots for press page and blog post.
+1. [ ] Release 2.5.x 
+1. [x] Prepare a a release announcement news blog post: https://github.com/mixxxdj/website/pull/487
+1. [ ] Close the 2.6.0 Milestone 
+1. [ ] Take release screenshots for press page and blog post.
     1.  [ ] Deere, LateNight, Shade, Tango
     2.  [ ] Load up samplers, preview deck, etc.
     3.  [ ] Show Stem controls in waveforms
@@ -26,7 +26,19 @@ release candidates).
         1.  [ ] macOS can produce particularly pretty drop-shadow
             screenshots with `Shift-Command-4` followed by the spacebar,
             then click the window to screenshot.
-7. [ ] Send out pre-announcement to the DJ press (to ensure, that they have enough time to write articles and record review videos)<br>
+1. [ ] Verify 
+    1. [ ] the latest version of https://github.com/mixxxdj/manual/tree/2.6 is published to <https://mixxx.org/manual/2.6/>
+    2. [ ] copyright year and version number in LICENSE
+    3. [ ] .github/workflows/build.yml and tools/deploy.py
+    4. [ ] Check Debian Changelog and PPA destination 
+1. [ ] Build release candidates:
+    1.  [ ] CMakeLists.txt Update VERSION and MIXXX_VERSION_PRERELEASE
+1. [ ] Perform QA testing with all release candidate binaries (Smoke Test) 
+    1. [ ] macOS Intel
+    2. [ ] macOS ARM
+    3. [ ] Ubuntu
+    4. [ ] Windows
+1. [ ] Send out pre-announcement to the DJ press (to ensure, that they have enough time to write articles and record review videos)<br>
     Public press contacts are:
      *   [press@wearecrossfader.co.uk](mailto:press@wearecrossfader.co.uk)
      *   [editor@djtechtools.com](mailto:editor@djtechtools.com)
@@ -46,19 +58,7 @@ release candidates).
      *   [businessproposals@dexxterclark.com](mailto:businessproposals@dexxterclark.com) www.deejayplaza.com
      *   [press@delamar.de](mailto:press@delamar.de)
      *   [ben@magneticmag.com](mailto:ben@magneticmag.com) Ben Lepper @ magneticmag.com
-8. [ ] Verify 
-    1. [ ] the latest version of https://github.com/mixxxdj/manual/tree/2.6 is published to <https://mixxx.org/manual/2.6/>
-    2. [ ] copyright year and version number in LICENSE
-    3. [ ] .github/workflows/build.yml and tools/deploy.py
-    4. [ ] Check Debian Changelog and PPA destination 
-9. [ ] Build release candidates:
-    1.  [ ] CMakeLists.txt Update VERSION and MIXXX_VERSION_PRERELEASE
-10. [ ] Perform QA testing with all release candidate binaries (Smoke Test) 
-    1. [ ] macOS Intel
-    2. [ ] macOS ARM
-    3. [ ] Ubuntu
-    4. [ ] Windows
-11. [ ] Add a git tag with a GPG signature 
+1. [ ] Add a git tag with a GPG signature 
     1. [ ] Update CHANGELOG.md and Replace (unreleased) with the current Date and add a commit "Release 2.6.0"
     2. [ ] ```git tag -s 2.6.0 -m "Mixxx 2.6.0"```  (double check identity / email you are using to tag!)
     3. [ ] ```git push --tags upstream 2.6.0```
@@ -67,10 +67,10 @@ release candidates).
         release commit.
     4. [ ] **Once pushed, a tag is forever. Never delete a tag from a
         remote.**
-12. [ ] Verify release binaries are available
+1. [ ] Verify release binaries are available
     1. [ ] https://downloads.mixxx.org/releases/2.6.0/
     2. [ ] https://launchpad.net/~mixxx/+archive/ubuntu/mixxx  
-13. [ ] Release
+1. [ ] Release
     1. [ ] Record SHA256sum of all packages in the [Release Checksums
         Google
         Doc](https://docs.google.com/spreadsheets/d/1E5vFa0gKf47P3LMMXpnr3JzsZ7-ENI03IgOkj9lxYQo/edit#gid=0)
@@ -80,13 +80,13 @@ release candidates).
     3. [ ] Update GitHub issues 
         1.  Create a 2.6.1 milestone 
         2.  Target all 2.6.0 issues that have not been fixed to 2.6.1 (or remove the milestone entirely) 
-14. [ ] Manual: Remove the developer version warning https://github.com/mixxxdj/manual/pull/376 and verify it at <https://mixxx.org/manual/2.4/> 
-15. [ ] Submit the new version to the Microsoft store
+1. [ ] Manual: Remove the developer version warning https://github.com/mixxxdj/manual/pull/376 and verify it at <https://mixxx.org/manual/2.4/> 
+1. [ ] Submit the new version to the Microsoft store
     1. [ ] Add the new features to the [description](https://learn.microsoft.com/en-us/windows/apps/publish/publish-your-app/add-and-edit-store-listing-info?pivots=store-installer-msix#description)
     2. [ ] Upload [screenshots](https://learn.microsoft.com/en-us/windows/apps/publish/publish-your-app/add-and-edit-store-listing-info?pivots=store-installer-msix#screenshots)
     3. [ ] Write a condensed version of the release notes for the [What's new in this version?](https://learn.microsoft.com/en-us/windows/apps/publish/publish-your-app/add-and-edit-store-listing-info?pivots=store-installer-msix#whats-new-in-this-version) section (1500 characters limit)
     4. [ ] Submit the .msi Installer as [app package](https://learn.microsoft.com/en-us/windows/apps/publish/publish-your-app/upload-app-packages?pivots=store-installer-msi-exe) (Note: That the verification process by Microsoft can take up to 3 working days)
-16. [ ] Update the website
+1. [ ] Update the website
     1. [ ] Update download page:
         1.  [ ] Do this after posting the announcement forum thread so you
             can link to the announcement
@@ -99,7 +99,7 @@ release candidates).
     5. [ ] Update <https://mixxx.org/manual/latest> symlink to point to
         2.6.
     7. [ ] Update copyright date here and on the blog
-17. [ ] Release announcement:
+1. [ ] Release announcement:
     1. [ ] Discourse is updated automatically after publishing the blog post and adding the first comment on the website
     2. [ ] Cross-post to Zulip \#announce stream
     3. [ ] Inform the press contacts (that were informed in step 6.) that the final release now happend
