@@ -13,7 +13,7 @@ release candidates).
     1. credits in `src/dialog/dlgabout.cpp`
     2. CHANGELOG.md
 4. [ ] Release 2.5.x 
-6. [ ] Prepare a a release announcement news blog post 
+6. [x] Prepare a a release announcement news blog post: https://github.com/mixxxdj/website/pull/487
 5. [ ] Close the 2.6.0 Milestone 
 6. [ ] Take release screenshots for press page and blog post.
     1.  [ ] Deere, LateNight, Shade, Tango
