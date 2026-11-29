@@ -15,7 +15,7 @@ release candidates).
 1. [ ] Release 2.5.x 
 1. [x] Prepare a a release announcement news blog post: https://github.com/mixxxdj/website/pull/487
 1. [ ] Close the 2.6.0 Milestone 
-1. [ ] Take release screenshots for press page and blog post.
+1. [ ] [Take release screenshots](Taking-Release-Screenshots) for press page and blog post.
     1.  [ ] Deere, LateNight, Shade, Tango
     2.  [ ] Load up samplers, preview deck, etc.
     3.  [ ] Show Stem controls in waveforms
