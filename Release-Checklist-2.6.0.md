@@ -3,15 +3,19 @@
 This process is followed when it is time for a release (after betas and
 release candidates).
 
-1.  [ ] Take care of the known regressions
+1. [x] Take care of the known regressions
    https://github.com/mixxxdj/mixxx/labels/regression
    Fix and merge them, or document them in the CHANGELOG? Release Notes.  
-2.  [ ] Release 2.5.x 
-3.  [ ] Close the 2.6.0 Milestone 
-4.  [ ] Update translations
-    1.   [ ] Push and pull translations for Mixxx as described here:
+2. [x] Update translations
+    1.   [x] Push and pull translations for Mixxx as described here:
         [Internationalization](Internationalization)
-5. [ ] Take release screenshots for press page and blog post.
+3. [x] Update files from Git log 
+    1. credits in `src/dialog/dlgabout.cpp`
+    2. CHANGELOG.md
+4. [ ] Release 2.5.x 
+6. [ ] Prepare a a release announcement news blog post 
+5. [ ] Close the 2.6.0 Milestone 
+6. [ ] Take release screenshots for press page and blog post.
     1.  [ ] Deere, LateNight, Shade, Tango
     2.  [ ] Load up samplers, preview deck, etc.
     3.  [ ] Show Stem controls in waveforms
@@ -22,7 +26,7 @@ release candidates).
         1.  [ ] macOS can produce particularly pretty drop-shadow
             screenshots with `Shift-Command-4` followed by the spacebar,
             then click the window to screenshot.
-6. [ ] Send out pre-announcement to the DJ press (to ensure, that they have enough time to write articles and record review videos)<br>
+7. [ ] Send out pre-announcement to the DJ press (to ensure, that they have enough time to write articles and record review videos)<br>
     Public press contacts are:
      *   [press@wearecrossfader.co.uk](mailto:press@wearecrossfader.co.uk)
      *   [editor@djtechtools.com](mailto:editor@djtechtools.com)
@@ -42,9 +46,6 @@ release candidates).
      *   [businessproposals@dexxterclark.com](mailto:businessproposals@dexxterclark.com) www.deejayplaza.com
      *   [press@delamar.de](mailto:press@delamar.de)
      *   [ben@magneticmag.com](mailto:ben@magneticmag.com) Ben Lepper @ magneticmag.com
-7. [ ] Update files from Git log 
-    1. credits in `src/dialog/dlgabout.cpp`
-    2. CHANGELOG.md
 8. [ ] Verify 
     1. [ ] the latest version of https://github.com/mixxxdj/manual/tree/2.6 is published to <https://mixxx.org/manual/2.6/>
     2. [ ] copyright year and version number in LICENSE
