@@ -11,6 +11,8 @@ When taking screenshots of Mixxx for the release, it is important that the image
 ## Taking the screenshots
 
 * Make the Mixxx window a standard high-rez screen size, at least 1920x1080 and preferably a HiDPI resolution like 3840x2160.
+* Take a screenshot of every skin and style combination available.
+* Name your files consistently:  `mixxx-VERSION-SKIN-STYLE-WWWWxHHHH.png`.
 * Each screenshot, regardless of skin, should be similar in presentation -- same view, same tracks loaded, etc.
 * Take screenshots of the Mixxx window itself, not with your cluttered desktop in the background. OS window decorations are acceptable
   * macOS can produce particularly pretty drop-shadow screenshots with Shift-Command-4 followed by the spacebar, then click the window to screenshot.
