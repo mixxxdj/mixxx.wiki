@@ -6,6 +6,7 @@ When taking screenshots of Mixxx for the release, it is important that the image
 * Other than selecting a particular skin, do not change the settings from the Mixxx default.  Don't change the library headers, waveform settings, or other options.
 * Do load up decks, samplers, effects, and preview deck.
 * Do show Stem controls in waveforms.
+* Make sure there is visible (non-empty) coverart visible in the preview and spinnies.
 * Make sure there is no offensive / adult language in the selected tracks, comments, etc.
 
 ## Taking the screenshots
