@@ -50,6 +50,7 @@ release candidates).
      *   [businessproposals@dexxterclark.com](mailto:businessproposals@dexxterclark.com) www.deejayplaza.com
      *   [press@delamar.de](mailto:press@delamar.de)
      *   [ben@magneticmag.com](mailto:ben@magneticmag.com) Ben Lepper @ magneticmag.com
+     *   [staff@thedjcoach.com](mailto:staff@thedjcoach.com)
 1. [ ] Add a git tag with a GPG signature 
     1. [ ] Update CHANGELOG.md and Replace (unreleased) with the current Date and add a commit "Release 2.6.0"
     2. [ ] ```git tag -s 2.6.0 -m "Mixxx 2.6.0"```  (double check identity / email you are using to tag!)
