@@ -20,8 +20,8 @@ release candidates).
     1.  [x] Optional: examples from multiple operating systems.
 1. [ ] Verify 
     1. [ ] the latest version of https://github.com/mixxxdj/manual/tree/2.6 is published to <https://mixxx.org/manual/2.6/>
-    2. [ ] copyright year and version number in LICENSE
-    3. [ ] .github/workflows/build.yml and tools/deploy.py
+    2. [x] copyright year and version number in LICENSE
+    3. [x] .github/workflows/build.yml and tools/deploy.py
     4. [ ] Check Debian Changelog and PPA destination 
 1. [ ] Build release candidates:
     1.  [ ] CMakeLists.txt Update VERSION and MIXXX_VERSION_PRERELEASE
