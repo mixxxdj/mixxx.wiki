@@ -35,6 +35,7 @@ release candidates).
      *   [press@wearecrossfader.co.uk](mailto:press@wearecrossfader.co.uk)
      *   [editor@djtechtools.com](mailto:editor@djtechtools.com)
      *   [info@digitaldjtips.com](mailto:info@digitaldjtips.com)
+     *   [phil@digitaldjtips.com](mailto:Phil%20Morse%20%3cphil@digitaldjtips.com%3e)>
      *   [redaktion@remise3.de](mailto:redaktion@remise3.de)
      *   [info@dj-lab.de](mailto:info@dj-lab.de)
      *   https://cdm.link/submit-newswire-article/ [editor@createdigitalmusic.com](mailto:editor@createdigitalmusic.com)
