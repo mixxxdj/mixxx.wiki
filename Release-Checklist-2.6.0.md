@@ -15,9 +15,9 @@ release candidates).
 1. [ ] Release 2.5.x 
 1. [x] Prepare a a release announcement news blog post: https://github.com/mixxxdj/website/pull/487
 1. [ ] Close the 2.6.0 Milestone 
-1. [ ] [Take release screenshots](Taking-Release-Screenshots) for press page and blog post.
-    1.  [ ] Deere, LateNight, Shade, Tango
-    1.  [ ] Optional: examples from multiple operating systems.
+1. [x] [Take release screenshots](Taking-Release-Screenshots) for press page and blog post.
+    1.  [x] Deere, LateNight, Shade, Tango
+    1.  [x] Optional: examples from multiple operating systems.
 1. [ ] Verify 
     1. [ ] the latest version of https://github.com/mixxxdj/manual/tree/2.6 is published to <https://mixxx.org/manual/2.6/>
     2. [ ] copyright year and version number in LICENSE
