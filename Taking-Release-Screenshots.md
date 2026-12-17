@@ -3,6 +3,7 @@ When taking screenshots of Mixxx for the release, it is important that the image
 ## Configuring Mixxx for taking screenshots
 
 * Make sure you are running the correct version of Mixxx -- double-check the About window first before proceeding.
+* Run Mixxx in fullscreen mode with menubar, no system components visible (taskbar, window decorations etc.).
 * Other than selecting a particular skin, do not change the settings from the Mixxx default.  Don't change the library headers, waveform settings, or other options.
 * Do load up decks, samplers, effects, and preview deck.
 * Do show Stem controls in waveforms.
