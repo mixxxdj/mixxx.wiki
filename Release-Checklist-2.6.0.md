@@ -30,6 +30,7 @@ release candidates).
     2. [ ] macOS ARM
     3. [ ] Ubuntu
     4. [ ] Windows
+    5. [ ] AppImage
 1. [ ] Send out pre-announcement to the DJ press (to ensure, that they have enough time to write articles and record review videos)<br>
     Public press contacts are:
      *   [press@wearecrossfader.co.uk](mailto:press@wearecrossfader.co.uk)
