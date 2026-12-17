@@ -19,7 +19,7 @@ release candidates).
     1.  [x] Deere, LateNight (2 variants), Shade (3 variants), Tango
     1.  [x] Optional: examples from multiple operating systems.
 1. [ ] Verify 
-    1. [ ] the latest version of https://github.com/mixxxdj/manual/tree/2.6 is published to <https://mixxx.org/manual/2.6/>
+    1. [x] the latest version of https://github.com/mixxxdj/manual/tree/2.6 is published to <https://mixxx.org/manual/2.6/>
     2. [x] copyright year and version number in LICENSE
     3. [x] .github/workflows/build.yml and tools/deploy.py
     4. [ ] Check Debian Changelog and PPA destination 
