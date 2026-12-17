@@ -17,7 +17,7 @@ release candidates).
 1. [ ] Close the 2.6.0 Milestone 
 1. [x] [Take release screenshots](Taking-Release-Screenshots) for press page, blog post, and skin previews in code.
     1.  [x] Deere, LateNight (2 variants), Shade (3 variants), Tango
-    2.  [ ] fullscreen mode with menubar (no system components like taskbar)
+    2.  [ ] Fullscreen mode with menubar (no system components like taskbar, window decorations etc.)
     3.  [x] Optional: examples from multiple operating systems.
 1. [ ] Verify 
     1. [x] the latest version of https://github.com/mixxxdj/manual/tree/2.6 is published to <https://mixxx.org/manual/2.6/>
