@@ -67,7 +67,7 @@ release candidates).
     * openmamba: [silvan@openmamba.org](silvan@openmamba.org)
     * OpenMandriva: [bero@lindev.ch](bero@lindev.ch)
     * Pisi Linux: [suvari@pisilinux.org](suvari@pisilinux.org)
-    * Solus: [maddock.evan@vivaldi](maddock.evan@vivaldi.net).net
+    * Solus: [maddock.evan@vivaldi.net](maddock.evan@vivaldi.net)
     * T2 SDE: [rene@exactco.de](rene@exactco.de)
     * Termux: [termux@github.com](termux@github.com)
     * Void: [orphan@voidlinux.org](orphan@voidlinux.org)  (This may mean the package is orphaned)
