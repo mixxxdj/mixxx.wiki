@@ -56,7 +56,21 @@ release candidates).
      *   [staff@thedjcoach.com](mailto:staff@thedjcoach.com)
 1. [ ] Notify distro maintainers so they can get ready and update dependencies.
     * Full list: [Repology Listing](https://repology.org/project/mixxx/versions)
+    * Alpine Linux: [achill@achill.org](achill@achill.org)
+    * ALT Sisyphus: [lvol@altlinux.org](lvol@altlinux.org)
+    * Debian: [freee@debian.org](freee@debian.org), [piem@debian.org](piem@debian.org), [snd@debian.org](snd@debian.org)
     * Fedora: [mixxx-maintainers@fedoraproject.org](mixxx-maintainers@fedoraproject.org)
+    * FreeBSD: [acm@freebsd.org](acm@freebsd.org)
+    * Gentoo: [proaudio@gentoo.org](proaudio@gentoo.org)
+    * KaOS: [demm@kaosx.us](demm@kaosx.us)
+    * Nix: [benley@gmail.com](benley@gmail.com), [bernard.fortz@gmail.com](bernard.fortz@gmail.com)
+    * openmamba: [silvan@openmamba.org](silvan@openmamba.org)
+    * OpenMandriva: [bero@lindev.ch](bero@lindev.ch)
+    * Pisi Linux: [suvari@pisilinux.org](suvari@pisilinux.org)
+    * Solus: [maddock.evan@vivaldi](maddock.evan@vivaldi.net).net
+    * T2 SDE: [rene@exactco.de](rene@exactco.de)
+    * Termux: [termux@github.com](termux@github.com)
+    * Void: [orphan@voidlinux.org](orphan@voidlinux.org)  (This may mean the package is orphaned)
 1. [ ] Add a git tag with a GPG signature 
     1. [ ] Update CHANGELOG.md and Replace (unreleased) with the current Date and add a commit "Release 2.6.0"
     2. [ ] ```git tag -s 2.6.0 -m "Mixxx 2.6.0"```  (double check identity / email you are using to tag!)
