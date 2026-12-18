@@ -32,7 +32,7 @@ release candidates).
     3. [ ] Ubuntu
     4. [ ] Windows
     5. [ ] AppImage
-1. [ ] Send out pre-announcement to the DJ press (to ensure, that they have enough time to write articles and record review videos)<br>
+1. [x] Send out pre-announcement to the DJ press (to ensure, that they have enough time to write articles and record review videos)<br>
     Public press contacts are:
      *   [press@wearecrossfader.co.uk](mailto:press@wearecrossfader.co.uk)
      *   [editor@djtechtools.com](mailto:editor@djtechtools.com)
@@ -54,7 +54,7 @@ release candidates).
      *   [press@delamar.de](mailto:press@delamar.de)
      *   [ben@magneticmag.com](mailto:ben@magneticmag.com) Ben Lepper @ magneticmag.com
      *   [staff@thedjcoach.com](mailto:staff@thedjcoach.com)
-1. [ ] Notify distro maintainers so they can get ready and update dependencies.
+1. [x] Notify distro maintainers so they can get ready and update dependencies.
     * Full list: [Repology Listing](https://repology.org/project/mixxx/versions)
     * Alpine Linux: [achill@achill.org](achill@achill.org)
     * ALT Sisyphus: [lvol@altlinux.org](lvol@altlinux.org)
