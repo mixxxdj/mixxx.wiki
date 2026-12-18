@@ -27,11 +27,11 @@ release candidates).
 1. [ ] Build release candidates:
     1.  [ ] CMakeLists.txt Update VERSION and MIXXX_VERSION_PRERELEASE
 1. [ ] Perform QA testing with all release candidate binaries ([Smoke Testing](Smoke-Testing)) 
-    1. [ ] macOS Intel
+    1. [x] macOS Intel
     2. [ ] macOS ARM
     3. [ ] Ubuntu
-    4. [ ] Windows
-    5. [ ] AppImage
+    4. [x] Windows
+    5. [x] AppImage
 1. [x] Send out pre-announcement to the DJ press (to ensure, that they have enough time to write articles and record review videos)<br>
     Public press contacts are:
      *   [press@wearecrossfader.co.uk](mailto:press@wearecrossfader.co.uk)
