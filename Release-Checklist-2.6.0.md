@@ -37,7 +37,7 @@ release candidates).
      *   [press@wearecrossfader.co.uk](mailto:press@wearecrossfader.co.uk)
      *   [editor@djtechtools.com](mailto:editor@djtechtools.com)
      *   [info@digitaldjtips.com](mailto:info@digitaldjtips.com)
-     *   [phil@digitaldjtips.com](mailto:Phil%20Morse%20%3cphil@digitaldjtips.com%3e)>
+     *   [phil@digitaldjtips.com](mailto:Phil%20Morse%20%3cphil@digitaldjtips.com%3e)
      *   [redaktion@remise3.de](mailto:redaktion@remise3.de)
      *   [info@dj-lab.de](mailto:info@dj-lab.de)
      *   https://cdm.link/submit-newswire-article/ [editor@createdigitalmusic.com](mailto:editor@createdigitalmusic.com)
@@ -49,8 +49,6 @@ release candidates).
      *   [editors@musictech.net](editors@musictech.net)
      *   [contact@musicradar.com](contact@musicradar.com)
      *   [amazona24@amazona.de](amazona24@amazona.de)
-     *   [andre@dj-magazin.de](andre@dj-magazin.de)
-     *   [businessproposals@dexxterclark.com](mailto:businessproposals@dexxterclark.com) www.deejayplaza.com
      *   [press@delamar.de](mailto:press@delamar.de)
      *   [ben@magneticmag.com](mailto:ben@magneticmag.com) Ben Lepper @ magneticmag.com
      *   [staff@thedjcoach.com](mailto:staff@thedjcoach.com)
@@ -58,7 +56,7 @@ release candidates).
     * Full list: [Repology Listing](https://repology.org/project/mixxx/versions)
     * Alpine Linux: [achill@achill.org](achill@achill.org)
     * ALT Sisyphus: [lvol@altlinux.org](lvol@altlinux.org)
-    * Debian: [freee@debian.org](freee@debian.org), [piem@debian.org](piem@debian.org), [snd@debian.org](snd@debian.org)
+    * Debian: [freee@debian.org](freee@debian.org), [snd@debian.org](snd@debian.org)
     * Fedora: [mixxx-maintainers@fedoraproject.org](mixxx-maintainers@fedoraproject.org)
     * FreeBSD: [acm@freebsd.org](acm@freebsd.org)
     * Gentoo: [proaudio@gentoo.org](proaudio@gentoo.org)
@@ -69,7 +67,6 @@ release candidates).
     * Pisi Linux: [suvari@pisilinux.org](suvari@pisilinux.org)
     * Solus: [maddock.evan@vivaldi.net](maddock.evan@vivaldi.net)
     * T2 SDE: [rene@exactco.de](rene@exactco.de)
-    * Termux: [termux@github.com](termux@github.com)
     * Void: [orphan@voidlinux.org](orphan@voidlinux.org)  (This may mean the package is orphaned)
 1. [ ] Add a git tag with a GPG signature 
     1. [ ] Update CHANGELOG.md and Replace (unreleased) with the current Date and add a commit "Release 2.6.0"
