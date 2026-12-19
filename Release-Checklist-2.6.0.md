@@ -67,7 +67,6 @@ release candidates).
     * Pisi Linux: [suvari@pisilinux.org](suvari@pisilinux.org)
     * Solus: [maddock.evan@vivaldi.net](maddock.evan@vivaldi.net)
     * T2 SDE: [rene@exactco.de](rene@exactco.de)
-    * Void: [orphan@voidlinux.org](orphan@voidlinux.org)  (This may mean the package is orphaned)
 1. [ ] Add a git tag with a GPG signature 
     1. [ ] Update CHANGELOG.md and Replace (unreleased) with the current Date and add a commit "Release 2.6.0"
     2. [ ] ```git tag -s 2.6.0 -m "Mixxx 2.6.0"```  (double check identity / email you are using to tag!)
