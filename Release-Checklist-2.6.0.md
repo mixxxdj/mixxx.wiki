@@ -48,7 +48,7 @@ release candidates).
      *   [press@delamar.de](press@delamar.de)
      *   [editors@musictech.net](editors@musictech.net)
      *   [contact@musicradar.com](contact@musicradar.com)
-     *   [amazona24@amazona.de](amazona24@amazona.de)
+     *   [DJ Redaktion Amazona.de](mailto:redaktiondj@amazona.de>)
      *   [press@delamar.de](mailto:press@delamar.de)
      *   [ben@magneticmag.com](mailto:ben@magneticmag.com) Ben Lepper @ magneticmag.com
      *   [staff@thedjcoach.com](mailto:staff@thedjcoach.com)
