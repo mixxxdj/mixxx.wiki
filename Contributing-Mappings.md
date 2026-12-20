@@ -403,8 +403,7 @@ These coding conventions are mandatory for new Javascript code in Mixxx:
   - Always put `var` before variable declarations to avoid accidentally
     declaring global variables.
   - Do not write one-line `if` statements or one-line functions...
-    :note: For more information, go to [midi scripting](midi%20scripting)
-    and [hid\_mapping\_format](hid_mapping_format).
+    :note: For more information, go to [midi scripting](midi%20scripting).
   - Always use brackets for `if` statements. Put the opening `{` on the
     same line as the conditional expression and the closing bracket `}`
     on its own line.
