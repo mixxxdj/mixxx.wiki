@@ -8,6 +8,13 @@ well as [working on Mixxx's core with C++](home#developer_documentation).
 _Note, that VSCode is a completely different editor than 'Visual Studio', which is also available as a free (but closed source) [Community Edition](Visual%20Studio%20Community).<br>
 If you intend to build Mixxx on Windows, use the Visual Studio 2019 (Community Edition) as described [here](Compiling-On-Windows)!_
 
+
+## Setting up VScode for editing JavaScript controller mappings
+
+We recommend to install the following VSCode extensions that shows you the available syntax of all Mixxx Control Objects in the editor: 
+https://open-vsx.org/extension/Serveny/ts-union-docs-vscode-extension
+
+
 ## Setting up VScode for C++
 
 Note: Most of this guide will assume that you have a folder named
