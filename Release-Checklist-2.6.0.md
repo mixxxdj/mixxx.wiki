@@ -24,12 +24,12 @@ release candidates).
     2. [x] copyright year and version number in LICENSE
     3. [x] .github/workflows/build.yml and tools/deploy.py
     4. [ ] Check Debian Changelog and PPA destination 
-1. [ ] Build release candidates:
-    1.  [ ] CMakeLists.txt Update VERSION and MIXXX_VERSION_PRERELEASE
-1. [ ] Perform QA testing with all release candidate binaries ([Smoke Testing](Smoke-Testing)) 
+1. [x] Build release candidates:
+    1.  [x] CMakeLists.txt Update VERSION and MIXXX_VERSION_PRERELEASE
+1. [x] Perform QA testing with all release candidate binaries ([Smoke Testing](Smoke-Testing)) 
     1. [x] macOS Intel
-    2. [ ] macOS ARM
-    3. [ ] Ubuntu
+    2. [x] macOS ARM
+    3. [x] Ubuntu
     4. [x] Windows
     5. [x] AppImage
 1. [x] Send out pre-announcement to the DJ press (to ensure, that they have enough time to write articles and record review videos)<br>
@@ -67,18 +67,18 @@ release candidates).
     * Pisi Linux: [suvari@pisilinux.org](suvari@pisilinux.org)
     * Solus: [maddock.evan@vivaldi.net](maddock.evan@vivaldi.net)
     * T2 SDE: [rene@exactco.de](rene@exactco.de)
-1. [ ] Add a git tag with a GPG signature 
-    1. [ ] Update CHANGELOG.md and Replace (unreleased) with the current Date and add a commit "Release 2.6.0"
-    2. [ ] ```git tag -s 2.6.0 -m "Mixxx 2.6.0"```  (double check identity / email you are using to tag!)
-    3. [ ] ```git push --tags upstream 2.6.0```
-    4. [ ] This can be done to a commit after it has been pushed or merged
+1. [x] Add a git tag with a GPG signature 
+    1. [x] Update CHANGELOG.md and Replace (unreleased) with the current Date and add a commit "Release 2.6.0"
+    2. [x] ```git tag -s 2.6.0 -m "Mixxx 2.6.0"```  (double check identity / email you are using to tag!)
+    3. [x] ```git push --tags upstream 2.6.0```
+    4. [x] This can be done to a commit after it has been pushed or merged
         from the release candidate PR, so wait until you're sure you're ready to tag the
         release commit.
-    4. [ ] **Once pushed, a tag is forever. Never delete a tag from a
+    4. [x] **Once pushed, a tag is forever. Never delete a tag from a
         remote.**
-1. [ ] Verify release binaries are available
-    1. [ ] https://downloads.mixxx.org/releases/2.6.0/
-    2. [ ] https://launchpad.net/~mixxx/+archive/ubuntu/mixxx  
+1. [x] Verify release binaries are available
+    1. [x] https://downloads.mixxx.org/releases/2.6.0/
+    2. [x] https://launchpad.net/~mixxx/+archive/ubuntu/mixxx  
 1. [ ] Release
     1. [ ] Record SHA256sum of all packages in the [Release Checksums
         Google
