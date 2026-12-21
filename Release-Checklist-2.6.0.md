@@ -85,7 +85,7 @@ release candidates).
         Doc](https://docs.google.com/spreadsheets/d/1E5vFa0gKf47P3LMMXpnr3JzsZ7-ENI03IgOkj9lxYQo/edit#gid=0)
         as a backup and record independent of downloads.mixxx.org (for
         forensic purposes).
-    2. [x] Make a release in GitHub (do not do this, before the release announcement is ready to publish, because bots and aggregators are scanning the state change and publish trash release announcements within minutes - just to be the first to report about it)
+    2. [x] Make a release in GitHub (**do not do this before the release announcement is ready to publish**, because bots and aggregators are scanning the state change and publish trash release announcements within minutes - just to be the first to report about it)
     3. [ ] Update GitHub issues 
         1.  Create a 2.6.1 milestone 
         2.  Target all 2.6.0 issues that have not been fixed to 2.6.1 (or remove the milestone entirely) 
