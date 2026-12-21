@@ -12,18 +12,18 @@ release candidates).
 1. [x] Update files from Git log 
     1. credits in `src/dialog/dlgabout.cpp`
     2. CHANGELOG.md
-1. [ ] Release 2.5.x 
+1. [x] Release 2.5.x 
 1. [x] Prepare a a release announcement news blog post: https://github.com/mixxxdj/website/pull/487
-1. [ ] Close the 2.6.0 Milestone 
+1. [x] Close the 2.6.0 Milestone 
 1. [x] [Take release screenshots](Taking-Release-Screenshots) for press page, blog post, and skin previews in code.
     1.  [x] Deere, LateNight (2 variants), Shade (3 variants), Tango
-    2.  [ ] Fullscreen mode with menubar (no system components like taskbar, window decorations etc.)
+    2.  [x] Fullscreen mode with menubar (no system components like taskbar, window decorations etc.)
     3.  [x] Optional: examples from multiple operating systems.
-1. [ ] Verify 
+1. [x] Verify 
     1. [x] the latest version of https://github.com/mixxxdj/manual/tree/2.6 is published to <https://mixxx.org/manual/2.6/>
     2. [x] copyright year and version number in LICENSE
     3. [x] .github/workflows/build.yml and tools/deploy.py
-    4. [ ] Check Debian Changelog and PPA destination 
+    4. [x] Check Debian Changelog and PPA destination 
 1. [x] Build release candidates:
     1.  [x] CMakeLists.txt Update VERSION and MIXXX_VERSION_PRERELEASE
 1. [x] Perform QA testing with all release candidate binaries ([Smoke Testing](Smoke-Testing)) 
