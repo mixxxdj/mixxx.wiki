@@ -79,7 +79,7 @@ release candidates).
 1. [x] Verify release binaries are available
     1. [x] https://downloads.mixxx.org/releases/2.6.0/
     2. [x] https://launchpad.net/~mixxx/+archive/ubuntu/mixxx  
-1. [ ] Release
+1. [x] Release
     1. [x] Record SHA256sum of all packages in the [Release Checksums
         Google
         Doc](https://docs.google.com/spreadsheets/d/1E5vFa0gKf47P3LMMXpnr3JzsZ7-ENI03IgOkj9lxYQo/edit#gid=0)
@@ -96,14 +96,14 @@ release candidates).
     3. [ ] Write a condensed version of the release notes for the [What's new in this version?](https://learn.microsoft.com/en-us/windows/apps/publish/publish-your-app/add-and-edit-store-listing-info?pivots=store-installer-msix#whats-new-in-this-version) section (1500 characters limit)
     4. [ ] Submit the .msi Installer as [app package](https://learn.microsoft.com/en-us/windows/apps/publish/publish-your-app/upload-app-packages?pivots=store-installer-msi-exe) (Note: That the verification process by Microsoft can take up to 3 working days)
 1. [ ] Update the website
-    1. [ ] Update download page:
-        1.  [ ] Do this after posting the announcement forum thread so you
+    1. [x] Update download page:
+        1.  [x] Do this after posting the announcement forum thread so you
             can link to the announcement
         2.  [ ] hide beta downloads
-        3.  [ ] move current release to previous
-        4.  [ ] replace current with new links
+        3.  [x] move current release to previous
+        4.  [x] replace current with new links
     2. [ ] Update frontpage / features page / etc.
-    3. [ ] Update screenshot downloads on Press page.
+    3. [x] Update screenshot downloads on Press page.
     4. [ ] Update credits for contributors to latest release.
     5. [ ] Update <https://mixxx.org/manual/latest> symlink to point to
         2.6.
