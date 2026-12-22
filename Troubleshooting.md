@@ -410,6 +410,12 @@ installed. See also [\#What should I do to get Mixxx to run the best it
 can on my
 computer?](#What%20should%20I%20do%20to%20get%20Mixxx%20to%20run%20the%20best%20it%20can%20on%20my%20computer?)
 
+## Mixxx executable file is missing on Windows
+
+On rare occasions, the installation aborts prematurely and mixxx.exe is not created.
+If this happens, rerun the installer and choose "Repair Installation" and the files should be restored.
+No library or configuration data will be lost.
+
 ## Mixxx freezes, crashes, or otherwise misbehaves and I have an nVidia graphics card
 
 Before you try anything else, please update or reinstall your nVidia
